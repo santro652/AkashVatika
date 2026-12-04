@@ -26,5 +26,9 @@
     <string name="stage_fruiting">Fruiting</string>
     <string name="floor_name">Floor name</string>
     <string name="fed_today">Fed today</string>
+    <string name="fed_logged">Logged for today</string>
+    <string name="completed_today">Completed today</string>
+    <string name="undo">Undo</string>
+    <string name="did_it_today">I did this today</string>
     <string name="guidance_note">General guidance, not yet reviewed by an expert for your area. Doses come from your product label.</string>
 </resources>

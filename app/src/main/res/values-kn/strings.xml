@@ -26,4 +26,8 @@
     <string name="stage_fruiting">ಕಾಯಿ ಬಿಡುವ ಹಂತ</string>
     <string name="floor_name">ಮಹಡಿಯ ಹೆಸರು</string>
     <string name="fed_today">ಇಂದು ಗೊಬ್ಬರ ಹಾಕಿದೆ</string>
+    <string name="fed_logged">ಇಂದಿಗೆ ದಾಖಲಾಗಿದೆ</string>
+    <string name="completed_today">ಇಂದು ಮುಗಿದ ಕೆಲಸಗಳು</string>
+    <string name="undo">ಹಿಂತೆಗೆ</string>
+    <string name="did_it_today">ಇಂದೇ ಮಾಡಿದೆ</string>
 </resources>

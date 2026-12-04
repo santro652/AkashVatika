@@ -19,10 +19,15 @@ data class Plant(
     val nickname: String,
     val potLitres: Int,
     val stage: String,      // "vegetative", "flowering" or "fruiting"
-    val addedOn: Long       // epoch day
+    val addedOn: Long,      // epoch day the plant was added to the app
+    val stageCheckedOn: Long,   // epoch day the user last confirmed the stage
+    val startedOn: Long         // rough epoch day the plant started growing
 )
 
-/** One thing the user did. plantId is empty for a whole-garden job such as spray day. */
+/**
+ * One thing the user did. plantId is empty for a whole-garden job such as spray day.
+ * kind: "feed" (a full feed), "light" (liquid compost and similar), "spray".
+ */
 data class LogEntry(val id: String, val plantId: String, val kind: String, val day: Long, val note: String)
 
 data class AppData(
@@ -30,7 +35,9 @@ data class AppData(
     val plants: List<Plant> = emptyList(),
     val logs: List<LogEntry> = emptyList(),
     val snoozes: Map<String, Long> = emptyMap(),   // task key -> epoch day it is hidden until
-    val organic: Boolean = true
+    val organic: Boolean = true,
+    val groupDays: Int = 14,     // feed days every 14 or 7 days; 0 = no grouping
+    val feedWeekday: Int = 7     // 1 = Monday ... 7 = Sunday
 )
 
 // ---------- Bundled knowledge base ----------
@@ -186,7 +193,9 @@ object Repo {
                         nickname = p.optString("nickname"),
                         potLitres = p.optInt("potLitres", 10),
                         stage = p.optString("stage", "vegetative"),
-                        addedOn = p.optLong("addedOn")
+                        addedOn = p.optLong("addedOn"),
+                        stageCheckedOn = p.optLong("stageCheckedOn", p.optLong("addedOn")),
+                        startedOn = p.optLong("startedOn", p.optLong("addedOn"))
                     )
                 )
             }
@@ -205,7 +214,10 @@ object Repo {
                     snoozes[k] = so.optLong(k)
                 }
             }
-            AppData(floors, plants, logs, snoozes, o.optBoolean("organic", true))
+            AppData(
+                floors, plants, logs, snoozes, o.optBoolean("organic", true),
+                o.optInt("groupDays", 14), o.optInt("feedWeekday", 7)
+            )
         } catch (e: Exception) {
             AppData()
         }
@@ -220,6 +232,7 @@ object Repo {
             pa.put(
                 JSONObject().put("id", p.id).put("floorId", p.floorId).put("typeId", p.typeId)
                     .put("nickname", p.nickname).put("potLitres", p.potLitres).put("stage", p.stage).put("addedOn", p.addedOn)
+                    .put("stageCheckedOn", p.stageCheckedOn).put("startedOn", p.startedOn)
             )
         }
         val la = JSONArray()
@@ -229,6 +242,7 @@ object Repo {
         val so = JSONObject()
         for ((k, v) in d.snoozes) so.put(k, v)
         o.put("floors", fa).put("plants", pa).put("logs", la).put("snoozes", so).put("organic", d.organic)
+        o.put("groupDays", d.groupDays).put("feedWeekday", d.feedWeekday)
         try {
             File(context.filesDir, FILE).writeText(o.toString())
         } catch (e: Exception) {

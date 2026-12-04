@@ -4,6 +4,7 @@ import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -11,6 +12,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -22,11 +24,13 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -38,6 +42,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -199,6 +204,30 @@ fun ScreenTitle(text: String, sub: String = "") {
 }
 
 @Composable
+fun BackButton(onClick: () -> Unit) {
+    FilledTonalButton(onClick = onClick) { Text("\u2190  " + stringResource(R.string.back), fontWeight = FontWeight.SemiBold) }
+}
+
+/** A coloured circle with the plant's first letter, until real plant pictures are added. */
+@Composable
+fun Avatar(type: PlantType?, name: String) {
+    val color = when (type?.category) {
+        "fruiting_veg", "legume", "root", "rhizome" -> Color(0xFFB45309)
+        "leafy", "herb", "foliage", "succulent" -> Color(0xFF1F6B3A)
+        "flower" -> Color(0xFFBE185D)
+        null -> Color(0xFF4A5A4D)
+        else -> Color(0xFF7C4A12)
+    }
+    Box(modifier = Modifier.size(44.dp).background(color, CircleShape), contentAlignment = Alignment.Center) {
+        Text(name.take(1).uppercase(), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+    }
+}
+
+fun showToast(context: android.content.Context, text: String) {
+    Toast.makeText(context, text, Toast.LENGTH_SHORT).show()
+}
+
+@Composable
 fun SectionTitle(text: String) {
     Text(text, fontSize = 16.sp, fontWeight = FontWeight.Bold)
 }
@@ -219,9 +248,13 @@ fun TodayScreen(onOpenGarden: () -> Unit) {
     val today = Scheduler.today()
     val tasks = Scheduler.tasks(data)
     val dueTasks = tasks.filter { it.dueDay <= today }
-    val upcoming = tasks.filter { it.dueDay > today && it.dueDay <= today + 14 }
+    val upcoming = tasks.filter { it.dueDay > today && it.dueDay <= today + 30 }
     val duePlantIds = dueTasks.flatMap { it.plantIds }.toSet()
     val onTrack = data.plants.count { it.id !in duePlantIds }
+    val fedToday = data.logs.count { it.kind == "feed" && it.day == today }
+    val sprayedToday = data.logs.any { it.kind == "spray" && it.day == today }
+    val lightToday = data.logs.count { it.kind == "light" && it.day == today }
+    var showLiquid by remember { mutableStateOf(false) }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -245,20 +278,65 @@ fun TodayScreen(onOpenGarden: () -> Unit) {
                     if (duePlantIds.isNotEmpty()) Pill(stringResource(R.string.due) + " ${duePlantIds.size}", due = true)
                 }
             }
-            if (dueTasks.isEmpty()) {
+            item {
+                OutlinedButton(onClick = { showLiquid = true }) { Text("Gave liquid feed") }
+            }
+            if (dueTasks.isEmpty() && fedToday == 0 && !sprayedToday && lightToday == 0) {
                 item { Text(stringResource(R.string.nothing_due), fontSize = 15.sp) }
             }
             items(dueTasks, key = { it.key }) { task ->
-                Card(modifier = Modifier.fillMaxWidth()) {
+                if (task.kind == "stage") {
+                    StageCheckCard(task)
+                } else Card(modifier = Modifier.fillMaxWidth()) {
                     Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text(task.title, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                        Text(task.detail, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text(task.detail, fontSize = 14.sp)
+                        if (task.grouped) {
+                            Text(
+                                "Grouped: these plants are due within a few days of each other, so one round covers them.",
+                                fontSize = 12.sp,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        if (task.note.isNotBlank()) {
+                            Text(task.note, fontSize = 13.sp, color = Color(0xFF8A4B08))
+                        }
                         val late = today - task.dueDay
                         Pill(if (late <= 0L) "Due today" else "Due $late days ago", due = true)
-                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Button(onClick = { Scheduler.markDone(context, task) }) { Text(stringResource(R.string.done)) }
+                        Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Button(onClick = {
+                                Scheduler.markDone(context, task)
+                                showToast(context, "Marked as done")
+                            }) { Text(stringResource(R.string.done)) }
                             OutlinedButton(onClick = { Scheduler.snooze(context, task, 1) }) { Text(stringResource(R.string.tomorrow)) }
                             OutlinedButton(onClick = { Scheduler.snooze(context, task, 3) }) { Text(stringResource(R.string.in_3_days)) }
+                        }
+                    }
+                }
+            }
+            if (fedToday > 0 || sprayedToday || lightToday > 0) {
+                item {
+                    Card(modifier = Modifier.fillMaxWidth()) {
+                        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Text("\u2713  " + stringResource(R.string.completed_today), fontSize = 16.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF1F6B3A))
+                            if (fedToday > 0) {
+                                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                                    Text(if (fedToday == 1) "Fed 1 plant" else "Fed $fedToday plants", fontSize = 14.sp)
+                                    TextButton(onClick = { Scheduler.undoToday(context, "feed") }) { Text(stringResource(R.string.undo)) }
+                                }
+                            }
+                            if (lightToday > 0) {
+                                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                                    Text(if (lightToday == 1) "Liquid feed: 1 plant" else "Liquid feed: $lightToday plants", fontSize = 14.sp)
+                                    TextButton(onClick = { Scheduler.undoToday(context, "light") }) { Text(stringResource(R.string.undo)) }
+                                }
+                            }
+                            if (sprayedToday) {
+                                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                                    Text("Neem spray, whole garden", fontSize = 14.sp)
+                                    TextButton(onClick = { Scheduler.undoToday(context, "spray") }) { Text(stringResource(R.string.undo)) }
+                                }
+                            }
                         }
                     }
                 }
@@ -266,16 +344,130 @@ fun TodayScreen(onOpenGarden: () -> Unit) {
             if (upcoming.isNotEmpty()) {
                 item { SectionTitle(stringResource(R.string.coming_up)) }
                 items(upcoming, key = { "up-" + it.key }) { task ->
-                    Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(task.title, fontSize = 14.sp, modifier = Modifier.weight(1f))
-                        Spacer(modifier = Modifier.width(8.dp))
-                        Text(Scheduler.formatDay(task.dueDay), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Card(modifier = Modifier.fillMaxWidth()) {
+                        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                            Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                Text(task.title, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                                Spacer(modifier = Modifier.width(8.dp))
+                                Pill(Scheduler.formatDay(task.dueDay), due = false)
+                            }
+                            Text(task.detail, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            if (task.kind != "stage") {
+                                TextButton(onClick = {
+                                    Scheduler.markDone(context, task)
+                                    showToast(context, "Marked as done")
+                                }) { Text(stringResource(R.string.did_it_today)) }
+                            }
+                        }
                     }
                 }
             }
         }
         item { Text(stringResource(R.string.guidance_note), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant) }
     }
+
+    if (showLiquid) {
+        LiquidFeedDialog(
+            askWhere = true,
+            onDismiss = { showLiquid = false },
+            onSave = { what, floorId ->
+                val ids = data.plants.filter { floorId.isEmpty() || it.floorId == floorId }.map { it.id }
+                val added = Scheduler.logLight(context, ids, what)
+                showToast(context, if (added == 1) "Saved for 1 plant" else "Saved for $added plants")
+                showLiquid = false
+            }
+        )
+    }
+}
+
+private val LiquidOptions = listOf("Liquid compost", "Vermiwash", "Jeevamrutha", "Rice water", "Other")
+
+/** One card that asks the gardener to confirm each plant's growth stage. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun StageCheckCard(task: CareTask) {
+    val context = LocalContext.current
+    val data = Repo.data
+    val today = Scheduler.today()
+    Card(modifier = Modifier.fillMaxWidth()) {
+        Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text(task.title, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+            Text(
+                "Look at each plant and tap what you see now. This decides what it is fed. Times are rough guides.",
+                fontSize = 13.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            for (id in task.plantIds) {
+                val plant = data.plants.firstOrNull { it.id == id }
+                val type = plant?.let { KnowledgeBase.type(it.typeId) }
+                if (plant != null && type != null) {
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(Scheduler.plantLabel(plant), fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                        Text(Scheduler.stageNudge(plant, type, today), fontSize = 13.sp)
+                        Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            for (s in listOf("vegetative", "flowering", "fruiting")) {
+                                FilterChip(
+                                    selected = plant.stage == s,
+                                    onClick = { Scheduler.setStage(context, plant.id, s) },
+                                    label = { Text(stageLabel(s)) }
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+            Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Button(onClick = {
+                    Scheduler.markDone(context, task)
+                    showToast(context, "Stage check done")
+                }) { Text("No change for the rest") }
+                OutlinedButton(onClick = { Scheduler.snooze(context, task, 1) }) { Text(stringResource(R.string.tomorrow)) }
+            }
+        }
+    }
+}
+
+/** Quick log for liquid compost and similar light feeds. floorId is empty for all plants. */
+@Composable
+fun LiquidFeedDialog(askWhere: Boolean, onDismiss: () -> Unit, onSave: (String, String) -> Unit) {
+    val data = Repo.data
+    var what by remember { mutableStateOf(LiquidOptions.first()) }
+    var where by remember { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text("Gave liquid feed") },
+        text = {
+            Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                for (option in LiquidOptions) {
+                    Row(modifier = Modifier.fillMaxWidth().clickable { what = option }, verticalAlignment = Alignment.CenterVertically) {
+                        RadioButton(selected = what == option, onClick = { what = option })
+                        Text(option, fontSize = 15.sp)
+                    }
+                }
+                if (askWhere) {
+                    HorizontalDivider()
+                    Text("Which plants?", fontSize = 14.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 8.dp))
+                    Row(modifier = Modifier.fillMaxWidth().clickable { where = "" }, verticalAlignment = Alignment.CenterVertically) {
+                        RadioButton(selected = where == "", onClick = { where = "" })
+                        Text("All plants", fontSize = 15.sp)
+                    }
+                    for (floor in data.floors) {
+                        Row(modifier = Modifier.fillMaxWidth().clickable { where = floor.id }, verticalAlignment = Alignment.CenterVertically) {
+                            RadioButton(selected = where == floor.id, onClick = { where = floor.id })
+                            Text(floor.name, fontSize = 15.sp)
+                        }
+                    }
+                }
+                Text(
+                    "This is logged as a light feed. It does not move the main feed day.",
+                    fontSize = 12.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        },
+        confirmButton = { TextButton(onClick = { onSave(what, where) }) { Text(stringResource(R.string.save)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
+    )
 }
 
 // ---------- Garden ----------
@@ -349,6 +541,8 @@ fun GardenScreen(onAddPlant: (String) -> Unit, onOpenPlant: (String) -> Unit) {
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
+                        Avatar(type, Scheduler.plantLabel(plant))
+                        Spacer(modifier = Modifier.width(12.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(Scheduler.plantLabel(plant), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                             Text(
@@ -404,6 +598,20 @@ private val PotPresets = listOf(
     "Large grow bag, about 45 x 45 cm" to 70
 )
 
+private val AgeOptions = listOf(
+    "Just planted, or a seedling" to 0,
+    "A few months old" to 3,
+    "Over a year old" to 12
+)
+
+private val LastFedOptions = listOf(
+    "Not sure" to -1,
+    "Today" to 0,
+    "About 1 week ago" to 7,
+    "About 2 weeks ago" to 14,
+    "A month ago or more" to 30
+)
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
@@ -414,6 +622,8 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
     var litres by remember { mutableStateOf(0) }
     var customLitres by remember { mutableStateOf("") }
     var stage by remember { mutableStateOf("vegetative") }
+    var lastFedDays by remember { mutableStateOf(-1) }
+    var ageMonths by remember { mutableStateOf(0) }
     val type = typeId?.let { KnowledgeBase.type(it) }
 
     if (type == null) {
@@ -425,7 +635,7 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
             contentPadding = PaddingValues(16.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            item { TextButton(onClick = onDone) { Text(stringResource(R.string.back)) } }
+            item { BackButton(onClick = onDone) }
             item { ScreenTitle(stringResource(R.string.add_plant)) }
             item {
                 OutlinedTextField(
@@ -441,9 +651,13 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
                     typeId = t.id
                     litres = 0
                 }) {
-                    Column(modifier = Modifier.padding(14.dp)) {
-                        Text(t.name, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-                        if (t.localName.isNotBlank()) Text(t.localName, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Row(modifier = Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Avatar(t, t.name)
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(t.name, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                            if (t.localName.isNotBlank()) Text(t.localName, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
                     }
                 }
             }
@@ -456,7 +670,7 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        TextButton(onClick = { typeId = null }) { Text(stringResource(R.string.back)) }
+        BackButton(onClick = { typeId = null })
         ScreenTitle(type.name, "Best pot: ${type.potIdeal} L or more. Smallest that works: ${type.potMin} L.")
         SectionTitle("What is it growing in?")
         for ((label, size) in PotPresets) {
@@ -494,6 +708,31 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
                 FilterChip(selected = stage == s, onClick = { stage = s }, label = { Text(stageLabel(s)) })
             }
         }
+        SectionTitle("How old is the plant?")
+        for ((label, months) in AgeOptions) {
+            Row(
+                modifier = Modifier.fillMaxWidth().clickable { ageMonths = months },
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                RadioButton(selected = ageMonths == months, onClick = { ageMonths = months })
+                Text(label, fontSize = 15.sp)
+            }
+        }
+        SectionTitle("When was it last fed?")
+        for ((label, days) in LastFedOptions) {
+            Row(
+                modifier = Modifier.fillMaxWidth().clickable { lastFedDays = days },
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                RadioButton(selected = lastFedDays == days, onClick = { lastFedDays = days })
+                Text(label, fontSize = 15.sp)
+            }
+        }
+        Text(
+            "This sets the first feed date. If you are not sure, the app waits about a week before the first feed.",
+            fontSize = 12.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
         OutlinedTextField(
             value = nickname,
             onValueChange = { nickname = it },
@@ -511,9 +750,18 @@ fun AddPlantScreen(floorId: String, onDone: () -> Unit) {
                     nickname = nickname.trim(),
                     potLitres = chosenLitres,
                     stage = stage,
-                    addedOn = Scheduler.today()
+                    addedOn = Scheduler.today(),
+                    stageCheckedOn = Scheduler.today(),
+                    startedOn = Scheduler.today() - ageMonths * 30L
                 )
-                Repo.update(context) { d -> d.copy(plants = d.plants + plant) }
+                val today = Scheduler.today()
+                val earlier = if (lastFedDays >= 0) {
+                    listOf(LogEntry(UUID.randomUUID().toString(), plant.id, "feed", today - lastFedDays, "Before using the app"))
+                } else {
+                    emptyList()
+                }
+                Repo.update(context) { d -> d.copy(plants = d.plants + plant, logs = d.logs + earlier) }
+                showToast(context, "Plant added")
                 onDone()
             }
         ) { Text(stringResource(R.string.save)) }
@@ -531,10 +779,11 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
     val plant = data.plants.firstOrNull { it.id == plantId }
     val type = plant?.let { KnowledgeBase.type(it.typeId) }
     var confirmDelete by remember { mutableStateOf(false) }
+    var showLiquid by remember { mutableStateOf(false) }
 
     if (plant == null || type == null) {
         Column(modifier = Modifier.padding(16.dp)) {
-            TextButton(onClick = onBack) { Text(stringResource(R.string.back)) }
+            BackButton(onClick = onBack)
             Text("This plant is no longer in the garden.")
         }
         return
@@ -550,16 +799,18 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        TextButton(onClick = onBack) { Text(stringResource(R.string.back)) }
-        ScreenTitle(Scheduler.plantLabel(plant), "${type.name} · $floorName · ${plant.potLitres} L pot")
+        BackButton(onClick = onBack)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Avatar(type, Scheduler.plantLabel(plant))
+            Spacer(modifier = Modifier.width(12.dp))
+            ScreenTitle(Scheduler.plantLabel(plant), "${type.name} · $floorName · ${plant.potLitres} L pot")
+        }
 
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             for (s in listOf("vegetative", "flowering", "fruiting")) {
                 FilterChip(
                     selected = plant.stage == s,
-                    onClick = {
-                        Repo.update(context) { d -> d.copy(plants = d.plants.map { if (it.id == plant.id) it.copy(stage = s) else it }) }
-                    },
+                    onClick = { Scheduler.setStage(context, plant.id, s) },
                     label = { Text(stageLabel(s)) }
                 )
             }
@@ -569,12 +820,15 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
             Card(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     val product = prettyName(Scheduler.product(info, data.organic))
-                    val days = nextFeed - today
+                    val fedToday = data.logs.any { it.kind == "feed" && it.plantId == plant.id && it.day == today }
+                    val feedTask = Scheduler.tasks(data).firstOrNull { it.kind == "feed" && plant.id in it.plantIds }
+                    val planned = feedTask?.dueDay ?: nextFeed
+                    val days = planned - today
                     val whenText = when {
-                        days > 1L -> "in $days days"
+                        days > 1L -> "in $days days, on " + Scheduler.formatDay(planned)
                         days == 1L -> "tomorrow"
                         days == 0L -> "today"
-                        else -> "${-days} days ago"
+                        else -> "was due ${-days} days ago"
                     }
                     Text("Next feed: $product, $whenText", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
                     Text(
@@ -582,7 +836,38 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
                         fontSize = 13.sp,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
-                    OutlinedButton(onClick = { Scheduler.logFeed(context, plant, product) }) { Text(stringResource(R.string.fed_today)) }
+                    if (feedTask != null && feedTask.grouped) {
+                        Text(
+                            "Moved to the garden feed day so it is fed together with other plants.",
+                            fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    Button(
+                        enabled = !fedToday,
+                        onClick = {
+                            Scheduler.logFeed(context, plant, product, today)
+                            showToast(context, "Feeding saved")
+                        }
+                    ) { Text(if (fedToday) "\u2713  " + stringResource(R.string.fed_logged) else stringResource(R.string.fed_today)) }
+                    OutlinedButton(onClick = { showLiquid = true }) { Text("Gave liquid feed") }
+                    val lightWeek = data.logs.count { it.kind == "light" && it.plantId == plant.id && it.day > today - 7 }
+                    if (lightWeek >= 2) {
+                        Text(
+                            "Liquid feed given $lightWeek times in the last week. More than about once a week may be too much.",
+                            fontSize = 12.sp,
+                            color = Color(0xFF8A4B08)
+                        )
+                    }
+                    Text("Fed on another day?", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        for ((label, ago) in listOf("Yesterday" to 1L, "3 days ago" to 3L, "1 week ago" to 7L)) {
+                            OutlinedButton(onClick = {
+                                Scheduler.logFeed(context, plant, product, today - ago)
+                                showToast(context, "Feeding saved")
+                            }) { Text(label, fontSize = 12.sp) }
+                        }
+                    }
                 }
             }
         }
@@ -640,9 +925,10 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
         if (history.isNotEmpty()) {
             SectionTitle("History")
             for (entry in history) {
-                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                    Text("Fed: ${entry.note}", fontSize = 14.sp, modifier = Modifier.weight(1f))
+                Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                    Text((if (entry.kind == "light") "Liquid: " else "Fed: ") + entry.note, fontSize = 14.sp, modifier = Modifier.weight(1f))
                     Text(Scheduler.formatDay(entry.day), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    TextButton(onClick = { Scheduler.removeLog(context, entry.id) }) { Text("Remove", fontSize = 12.sp) }
                 }
             }
         }
@@ -651,6 +937,18 @@ fun PlantDetailScreen(plantId: String, onBack: () -> Unit) {
         Text(stringResource(R.string.guidance_note), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedButton(onClick = { confirmDelete = true }) { Text(stringResource(R.string.delete)) }
         Spacer(modifier = Modifier.height(24.dp))
+    }
+
+    if (showLiquid) {
+        LiquidFeedDialog(
+            askWhere = false,
+            onDismiss = { showLiquid = false },
+            onSave = { what, _ ->
+                Scheduler.logLight(context, listOf(plant.id), what)
+                showToast(context, "Liquid feed saved")
+                showLiquid = false
+            }
+        )
     }
 
     if (confirmDelete) {
@@ -677,6 +975,7 @@ fun trimNumber(value: Double): String =
 
 // ---------- Settings ----------
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen() {
     val context = LocalContext.current
@@ -698,11 +997,38 @@ fun SettingsScreen() {
             Switch(checked = data.organic, onCheckedChange = { on -> Repo.update(context) { d -> d.copy(organic = on) } })
         }
         HorizontalDivider()
+        Text("Feed day", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+        Text(
+            "Plants that fall due within a few days of each other are fed together on one day. A plant never joins early by more than 3 days; otherwise it waits for the next feed day.",
+            fontSize = 13.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            for ((label, value) in listOf("Every 2 weeks" to 14, "Every week" to 7, "Off" to 0)) {
+                FilterChip(
+                    selected = data.groupDays == value,
+                    onClick = { Repo.update(context) { d -> d.copy(groupDays = value) } },
+                    label = { Text(label) }
+                )
+            }
+        }
+        if (data.groupDays > 0) {
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(listOf("Mon" to 1, "Tue" to 2, "Wed" to 3, "Thu" to 4, "Fri" to 5, "Sat" to 6, "Sun" to 7)) { day ->
+                    FilterChip(
+                        selected = data.feedWeekday == day.second,
+                        onClick = { Repo.update(context) { d -> d.copy(feedWeekday = day.second) } },
+                        label = { Text(day.first) }
+                    )
+                }
+            }
+        }
+        HorizontalDivider()
         Text("Reminders", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
         Text("One reminder at about 7 in the morning on days with work to do.", fontSize = 14.sp)
         HorizontalDivider()
         Text("About", fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-        Text("Akash Vatika 0.1. Your garden is stored only on this phone.", fontSize = 14.sp)
+        Text("Akash Vatika 0.1.2. Your garden is stored only on this phone.", fontSize = 14.sp)
         Text(stringResource(R.string.guidance_note), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
 }
