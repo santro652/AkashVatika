@@ -1,0 +1,6948 @@
+{
+  "version": "0.4-draft",
+  "note": "Draft data. Pot sizes, intervals, harvest times, pH and pest lists need review by a horticulturist before release. Doses must come from product labels. Home-remedy evidence was checked on 2026-12-04.",
+  "plants": [
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "local_names": {
+        "hi": "टमाटर"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "calcium",
+          "when": "flowering,fruiting",
+          "why": "helps prevent blossom-end rot and poor fruit set",
+          "organic": [
+            "gypsum",
+            "crushed_eggshell_powder"
+          ],
+          "chemical": [
+            "calcium_nitrate"
+          ]
+        }
+      ],
+      "common_pests": [
+        "whitefly",
+        "aphids",
+        "fruit borer",
+        "early blight"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Stake or cage plants. Water evenly to avoid fruit cracking.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          32
+        ],
+        "sow_tmin_min": 13,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove side suckers weekly on staked types; remove leaves touching the soil.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "Do not strip more than a few leaves at a time.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "cherry_tomato",
+      "name": "Cherry tomato",
+      "local_names": {
+        "hi": "चेरी टमाटर"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "calcium",
+          "when": "flowering,fruiting",
+          "why": "helps prevent blossom-end rot and poor fruit set",
+          "organic": [
+            "gypsum",
+            "crushed_eggshell_powder"
+          ],
+          "chemical": [
+            "calcium_nitrate"
+          ]
+        }
+      ],
+      "common_pests": [
+        "whitefly",
+        "aphids",
+        "spider mites"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Needs a support. Heavy fruiter.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 12,
+        "workable_min": 6,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          32
+        ],
+        "sow_tmin_min": 13,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove side suckers weekly on staked types; remove leaves touching the soil.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "Do not strip more than a few leaves at a time.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "chilli",
+      "name": "Chilli",
+      "local_names": {
+        "hi": "मिर्च"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "calcium",
+          "when": "flowering,fruiting",
+          "why": "helps prevent blossom-end rot and poor fruit set",
+          "organic": [
+            "gypsum",
+            "crushed_eggshell_powder"
+          ],
+          "chemical": [
+            "calcium_nitrate"
+          ]
+        }
+      ],
+      "common_pests": [
+        "thrips",
+        "mites",
+        "aphids",
+        "leaf curl"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Leaf curl is often thrips or mites, not nutrients.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 10,
+        "workable_min": 5,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          33
+        ],
+        "sow_tmin_min": 14,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the growing tip once at 20 to 30 cm to make the plant bushy.",
+        "hard": "Cut back by about half after the main harvest for a second flush.",
+        "hard_when": "After the main harvest, in mild weather",
+        "caution": "Skip if the plant is weak or diseased.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "capsicum",
+      "name": "Capsicum",
+      "local_names": {
+        "hi": "शिमला मिर्च"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "calcium",
+          "when": "flowering,fruiting",
+          "why": "helps prevent blossom-end rot and poor fruit set",
+          "organic": [
+            "gypsum",
+            "crushed_eggshell_powder"
+          ],
+          "chemical": [
+            "calcium_nitrate"
+          ]
+        }
+      ],
+      "common_pests": [
+        "aphids",
+        "thrips",
+        "mites"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Prefers mild temperatures; shade in peak summer.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 15,
+        "workable_min": 8,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          20,
+          30
+        ],
+        "sow_tmin_min": 13,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the first flower bud; remove shoots below the first fork.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "brinjal",
+      "name": "Brinjal (eggplant)",
+      "local_names": {
+        "hi": "बैंगन"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        5.5,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "calcium",
+          "when": "flowering,fruiting",
+          "why": "helps prevent blossom-end rot and poor fruit set",
+          "organic": [
+            "gypsum",
+            "crushed_eggshell_powder"
+          ],
+          "chemical": [
+            "calcium_nitrate"
+          ]
+        }
+      ],
+      "common_pests": [
+        "shoot and fruit borer",
+        "mealybugs",
+        "whitefly"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Remove borer-affected shoots and fruits early.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          34
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 250,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the tip once at 30 cm; remove borer-hit shoots at once.",
+        "hard": "Cut back by about half after the main harvest for a second crop.",
+        "hard_when": "After the main harvest, in mild weather",
+        "caution": "Feed and water after cutting back.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "okra",
+      "name": "Okra (bhindi)",
+      "local_names": {
+        "hi": "भिंडी"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "jassids",
+        "yellow vein mosaic virus"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Harvest often to keep the plant producing.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 15,
+        "workable_min": 8,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove old lower leaves below the harvested pods.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "local_names": {
+        "hi": "खीरा"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "red pumpkin beetle",
+        "powdery mildew",
+        "fruit fly"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Grow on a trellis. Keep soil evenly moist.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          25,
+          35
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the main vine tip when it reaches the trellis top; remove yellow leaves.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "bottle_gourd",
+      "name": "Bottle gourd (lauki)",
+      "local_names": {
+        "hi": "लौकी"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "red pumpkin beetle",
+        "fruit fly",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Needs a strong trellis and a large container.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the main vine tip at about 2 m to push fruiting side shoots.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "bitter_gourd",
+      "name": "Bitter gourd (karela)",
+      "local_names": {
+        "hi": "करेला"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "fruit fly",
+        "aphids",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Trellis needed. Pick fruit young.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the main vine tip at the trellis top; remove lower side shoots.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "ridge_gourd",
+      "name": "Ridge gourd (turai)",
+      "local_names": {
+        "hi": "तोरई"
+      },
+      "category": "fruiting_veg",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 10,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "red pumpkin beetle",
+        "fruit fly",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Trellis needed.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 25,
+        "workable_min": 13,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the main vine tip at the trellis top.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "french_beans",
+      "name": "French beans",
+      "local_names": {
+        "hi": "फ्रेंच बीन्स"
+      },
+      "category": "legume",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "light nitrogen (plant fixes some)",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "bean fly",
+        "rust"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Fixes some nitrogen; go easy on nitrogen feed.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 10,
+        "workable_min": 5,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          20,
+          30
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "peas",
+      "name": "Garden peas",
+      "local_names": {
+        "hi": "मटर"
+      },
+      "category": "legume",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "light nitrogen (plant fixes some)",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Cool-season crop. Needs support.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 10,
+        "workable_min": 5,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          27
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 100,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "local_names": {
+        "hi": "पालक"
+      },
+      "category": "leafy",
+      "sun_hours": 4,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 12,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "leaf miner"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Quick crop. Bolting means harvest now.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.95,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 1.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          30
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Harvest outer leaves; that is all the pruning needed.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "fenugreek",
+      "name": "Fenugreek (methi)",
+      "local_names": {
+        "hi": "मेथी"
+      },
+      "category": "leafy",
+      "sun_hours": 4,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 12,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Harvest in 3 to 4 weeks. Little feeding needed.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.95,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 6,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 1.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          30
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 150,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Harvest by cutting above the lowest leaves.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "coriander",
+      "name": "Coriander (dhania)",
+      "local_names": {
+        "hi": "धनिया"
+      },
+      "category": "leafy",
+      "sun_hours": 4,
+      "ph_range": [
+        6.2,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 12,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Bolts quickly in heat; sow in succession.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.95,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 1.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          30
+        ],
+        "sow_tmin_min": 8,
+        "sow_max_month_rain_mm": 150,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Harvest outer stems; remove flower stalks to delay bolting.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "amaranth",
+      "name": "Amaranth (chaulai)",
+      "local_names": {
+        "hi": "चौलाई"
+      },
+      "category": "leafy",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 12,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "leaf webber",
+        "aphids"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Fast grower.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.95,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 1.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          25,
+          38
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Cut tips to harvest; the plant branches again.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "lettuce",
+      "name": "Lettuce",
+      "local_names": {
+        "hi": "सलाद पत्ता"
+      },
+      "category": "leafy",
+      "sun_hours": 4,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 12,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "slugs"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Prefers cool weather and partial shade.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.95,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          28
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 150,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Harvest outer leaves.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint (pudina)",
+      "local_names": {
+        "hi": "पुदीना"
+      },
+      "category": "herb",
+      "sun_hours": 4,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "spider mites",
+        "rust"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Spreads fast; keep in its own pot.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 2,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          18,
+          33
+        ],
+        "sow_tmin_min": 8,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips often to keep it bushy.",
+        "hard": "Cut to 3 to 5 cm above the soil when it gets leggy.",
+        "hard_when": "Two or three times a year, in mild weather",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "tulsi",
+      "name": "Tulsi (holy basil)",
+      "local_names": {
+        "hi": "तुलसी"
+      },
+      "category": "herb",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "mealybugs",
+        "aphids",
+        "leaf-eating caterpillars"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Pinch flower spikes to keep it bushy.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          36
+        ],
+        "sow_tmin_min": 14,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch flower spikes weekly to keep leaves coming.",
+        "hard": "Cut back by about a third when woody and sparse.",
+        "hard_when": "End of winter, before new growth",
+        "caution": "Never cut into bare old wood with no leaves below the cut.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "sweet_basil",
+      "name": "Sweet basil",
+      "local_names": {},
+      "category": "herb",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "whitefly",
+        "downy mildew"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Pinch tops often.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          22,
+          34
+        ],
+        "sow_tmin_min": 14,
+        "sow_max_month_rain_mm": 250,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips and flower spikes weekly.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "curry_leaf",
+      "name": "Curry leaf (kadi patta)",
+      "local_names": {
+        "hi": "कढ़ी पत्ता"
+      },
+      "category": "herb",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "scale",
+        "aphids",
+        "leaf miner"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Slow to start. Prune lightly to branch.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 30,
+        "workable_min": 15,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 6,
+        "max": 12,
+        "note": "First light leaf harvest; a full harvest takes longer.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          36
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips while harvesting to make it branch.",
+        "hard": "Cut back by about a third to shape and renew.",
+        "hard_when": "Late winter, before the spring flush",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "lemongrass",
+      "name": "Lemongrass",
+      "local_names": {
+        "hi": "नींबू घास"
+      },
+      "category": "herb",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "few pests",
+        "leaf rust in wet spells"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Large clump. Avoid waterlogging.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 3,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          36
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dry outer leaves.",
+        "hard": "Cut the whole clump to about 15 cm.",
+        "hard_when": "Once or twice a year, before the rains",
+        "caution": "Wear gloves; leaf edges are sharp.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "spring_onion",
+      "name": "Spring onion",
+      "local_names": {
+        "hi": "हरी प्याज"
+      },
+      "category": "herb",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 25,
+        "cocopeat": 20,
+        "sand_perlite": 15
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "thrips",
+        "purple blotch in humidity"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Regrow from cuttings of white bulbs.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          30
+        ],
+        "sow_tmin_min": 6,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Cut leaves to harvest; they regrow.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "local_names": {
+        "hi": "गाजर"
+      },
+      "category": "root",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 20,
+        "cocopeat": 30,
+        "sand_perlite": 20
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "carrot fly",
+        "aphids"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Needs deep, loose soil. Too much nitrogen gives hairy roots.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 15,
+        "workable_min": 8,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2.5,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          28
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 150,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "local_names": {
+        "hi": "मूली"
+      },
+      "category": "root",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 20,
+        "cocopeat": 30,
+        "sand_perlite": 20
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "flea beetle",
+        "aphids"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Quick crop of 4 to 6 weeks.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 8,
+        "workable_min": 4,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1,
+        "max": 1.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "hybrid",
+        "local_desi",
+        "unknown"
+      ],
+      "variety_note": "Hybrids often yield more but may need more feeding, and seeds saved from hybrids may not breed true.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          30
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "ginger",
+      "name": "Ginger",
+      "local_names": {
+        "hi": "अदरक"
+      },
+      "category": "rhizome",
+      "sun_hours": 4,
+      "ph_range": [
+        5.5,
+        6.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "rhizome rot",
+        "shoot borer"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Wide container. Keep moist, never waterlogged.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 8,
+        "max": 10,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "turmeric",
+      "name": "Turmeric",
+      "local_names": {
+        "hi": "हल्दी"
+      },
+      "category": "rhizome",
+      "sun_hours": 4,
+      "ph_range": [
+        5.5,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "leaf spot",
+        "rhizome rot"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Wide container. Takes about 8 to 9 months.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.0,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 8,
+        "max": 9,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          26,
+          36
+        ],
+        "sow_tmin_min": 18,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "none",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon (nimbu)",
+      "local_names": {
+        "hi": "नींबू"
+      },
+      "category": "citrus",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "magnesium",
+          "when": "any",
+          "why": "corrects yellowing between leaf veins on older leaves",
+          "organic": [
+            "magnesium_sulphate_epsom_salt"
+          ],
+          "chemical": [
+            "magnesium_sulphate_epsom_salt"
+          ]
+        },
+        {
+          "nutrient": "micronutrients (zinc, iron)",
+          "when": "vegetative,fruiting",
+          "why": "citrus often shows yellowing from micronutrient shortage",
+          "organic": [
+            "seaweed_extract"
+          ],
+          "chemical": [
+            "chelated_micronutrient_mix"
+          ]
+        }
+      ],
+      "common_pests": [
+        "leaf miner",
+        "scale",
+        "citrus psyllid",
+        "aphids"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Good drainage matters. Prune after harvest.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.75,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 12,
+        "max": 36,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove water shoots, dead twigs and any shoot below the graft, any time.",
+        "hard": "Light shaping only: thin crowded branches, up to about a fifth of the canopy.",
+        "hard_when": "After the main harvest, in dry mild weather",
+        "caution": "Heavy pruning cuts the next crop.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Orange (santra)",
+      "local_names": {
+        "hi": "संतरा"
+      },
+      "category": "citrus",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "magnesium",
+          "when": "any",
+          "why": "corrects yellowing between leaf veins on older leaves",
+          "organic": [
+            "magnesium_sulphate_epsom_salt"
+          ],
+          "chemical": [
+            "magnesium_sulphate_epsom_salt"
+          ]
+        },
+        {
+          "nutrient": "micronutrients (zinc, iron)",
+          "when": "vegetative,fruiting",
+          "why": "citrus often shows yellowing from micronutrient shortage",
+          "organic": [
+            "seaweed_extract"
+          ],
+          "chemical": [
+            "chelated_micronutrient_mix"
+          ]
+        }
+      ],
+      "common_pests": [
+        "leaf miner",
+        "scale",
+        "citrus psyllid",
+        "aphids"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Large pot. Slow to fruit in containers.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.75,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 50,
+        "workable_min": 25,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 48,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove water shoots, dead twigs and any shoot below the graft, any time.",
+        "hard": "Light shaping only, up to about a fifth of the canopy.",
+        "hard_when": "After harvest",
+        "caution": "Heavy pruning cuts the next crop.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "sweet_lime",
+      "name": "Sweet lime (mosambi)",
+      "local_names": {
+        "hi": "मौसंबी"
+      },
+      "category": "citrus",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "magnesium",
+          "when": "any",
+          "why": "corrects yellowing between leaf veins on older leaves",
+          "organic": [
+            "magnesium_sulphate_epsom_salt"
+          ],
+          "chemical": [
+            "magnesium_sulphate_epsom_salt"
+          ]
+        },
+        {
+          "nutrient": "micronutrients (zinc, iron)",
+          "when": "vegetative,fruiting",
+          "why": "citrus often shows yellowing from micronutrient shortage",
+          "organic": [
+            "seaweed_extract"
+          ],
+          "chemical": [
+            "chelated_micronutrient_mix"
+          ]
+        }
+      ],
+      "common_pests": [
+        "leaf miner",
+        "scale",
+        "citrus psyllid"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Large pot.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.75,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 50,
+        "workable_min": 25,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 48,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove water shoots, dead twigs and any shoot below the graft, any time.",
+        "hard": "Light shaping only, up to about a fifth of the canopy.",
+        "hard_when": "After harvest",
+        "caution": "Heavy pruning cuts the next crop.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "mango_dwarf",
+      "name": "Mango (dwarf variety)",
+      "local_names": {
+        "hi": "आम"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 7,
+      "ph_range": [
+        5.5,
+        7.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "mango hopper",
+        "powdery mildew",
+        "mealybugs"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Use a dwarf grafted variety. Needs a very large container.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 100,
+        "workable_min": 50,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 48,
+        "note": "Grafted dwarf varieties fruit sooner; seed-grown trees take many years.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Tip-prune new shoots to keep the tree compact; remove dead twigs.",
+        "hard": "Shape lightly; avoid heavy cuts.",
+        "hard_when": "Right after harvest",
+        "caution": "Pruning late in the year removes next season's flowers.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "guava",
+      "name": "Guava (amrood)",
+      "local_names": {
+        "hi": "अमरूद"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 6,
+      "ph_range": [
+        5.5,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "fruit fly",
+        "mealybugs",
+        "wilt"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Prune to keep compact.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 60,
+        "workable_min": 30,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 12,
+        "max": 24,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Tip-prune shoots to trigger new growth, which carries the flowers.",
+        "hard": "Cut back branches by about a third.",
+        "hard_when": "After harvest",
+        "caution": "Guava fruits on new growth, so regular pruning helps.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "papaya",
+      "name": "Papaya",
+      "local_names": {
+        "hi": "पपीता"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "papaya mealybug",
+        "mosaic virus",
+        "root rot"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Never let water stand. Fast grower, short-lived.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 8,
+        "max": 12,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dead leaves only.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "Do not cut the main stem.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "pomegranate",
+      "name": "Pomegranate (anar)",
+      "local_names": {
+        "hi": "अनार"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 7,
+      "ph_range": [
+        5.5,
+        7.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "fruit borer",
+        "fruit cracking from uneven watering"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Tolerates heat. Water evenly once fruiting.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 36,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove suckers from the base and crossing twigs.",
+        "hard": "Light thinning to keep 3 to 5 main stems.",
+        "hard_when": "After harvest, in the cool dry season",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "fig",
+      "name": "Fig (anjeer)",
+      "local_names": {
+        "hi": "अंजीर"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "scale",
+        "fig mosaic",
+        "root rot"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Likes sun and drainage.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 12,
+        "max": 24,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips of new shoots after 5 or 6 leaves.",
+        "hard": "Cut back last season's branches by a third to a half.",
+        "hard_when": "Winter, when leaves have dropped",
+        "caution": "Sap irritates skin; wear gloves.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "chikoo",
+      "name": "Chikoo (sapota)",
+      "local_names": {
+        "hi": "चीकू"
+      },
+      "category": "fruit_tree",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        8.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "scale",
+        "mealybugs",
+        "leaf webber"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Slow growing. Needs a large pot.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 80,
+        "workable_min": 40,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 36,
+        "max": 60,
+        "note": "Grafted saplings; seed-grown trees take much longer.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dead and crossing twigs.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "Needs very little pruning.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "local_names": {
+        "hi": "एवोकाडो"
+      },
+      "category": "avocado",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 10,
+        "cocopeat": 20,
+        "sand_perlite": 30
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "root rot",
+        "thrips",
+        "mites"
+      ],
+      "neem_preventive_days": 28,
+      "doses": "set_from_product_label",
+      "notes": "Roots rot easily. Drainage is the top priority.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 60,
+        "workable_min": 30,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 48,
+        "note": "Grafted saplings fruit in a few years; seed-grown trees can take much longer.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "grafted",
+        "seedling",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Grafted saplings usually fruit years sooner than seed-grown trees, and dwarf varieties suit pots. Ask the user which they have; if unknown, use the slower end of the range.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the tip of young plants to make them branch.",
+        "hard": "Light shaping only.",
+        "hard_when": "After harvest, in mild weather",
+        "caution": "Exposed bark can sunburn after heavy cuts.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "banana",
+      "name": "Banana (kela)",
+      "local_names": {
+        "hi": "केला"
+      },
+      "category": "banana",
+      "sun_hours": 6,
+      "ph_range": [
+        5.5,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 40,
+        "cocopeat": 20,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "potassium",
+          "when": "any",
+          "why": "banana is a very heavy potassium feeder",
+          "organic": [
+            "wood_ash_small_amount",
+            "seaweed_extract"
+          ],
+          "chemical": [
+            "potassium_sulphate",
+            "NPK_13_0_45"
+          ]
+        }
+      ],
+      "common_pests": [
+        "aphids",
+        "banana weevil",
+        "leaf spot"
+      ],
+      "neem_preventive_days": 28,
+      "doses": "set_from_product_label",
+      "notes": "Heavy feeder and drinker. Dwarf varieties suit pots.",
+      "review_status": "draft",
+      "water": {
+        "kc": 1.1,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 60,
+        "workable_min": 30,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 9,
+        "max": 14,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "tissue_culture",
+        "sucker",
+        "dwarf",
+        "unknown"
+      ],
+      "variety_note": "Dwarf and tissue-culture plants suit pots better. Ask the user which they have.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          35
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dead leaves; keep one follower sucker and remove the rest.",
+        "hard": "Cut the fruited stem down after harvest.",
+        "hard_when": "After each harvest",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "grapes",
+      "name": "Grapes (angoor)",
+      "local_names": {
+        "hi": "अंगूर"
+      },
+      "category": "vine",
+      "sun_hours": 7,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "mealybugs",
+        "powdery and downy mildew"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Needs a trellis and annual pruning.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 60,
+        "workable_min": 30,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 24,
+        "max": 36,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove weak shoots and extra tendrils; tie in new canes.",
+        "hard": "Cut canes back hard to a few buds.",
+        "hard_when": "South India: about April and again about October. North India: January",
+        "caution": "Timing varies by region and variety; check locally.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "passion_fruit",
+      "name": "Passion fruit",
+      "local_names": {},
+      "category": "vine",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 21,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "fruit fly",
+        "fungal leaf spot"
+      ],
+      "neem_preventive_days": 21,
+      "doses": "set_from_product_label",
+      "notes": "Needs a strong trellis.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.8,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 60,
+        "workable_min": 30,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 9,
+        "max": 18,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          34
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Trim tangled or trailing shoots.",
+        "hard": "Cut fruited side shoots back to a few buds.",
+        "hard_when": "After harvest",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "dragon_fruit",
+      "name": "Dragon fruit",
+      "local_names": {
+        "hi": "ड्रैगन फ्रूट"
+      },
+      "category": "cactus_fruit",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 20,
+        "cocopeat": 10,
+        "sand_perlite": 40
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "stem rot",
+        "ants",
+        "mealybugs"
+      ],
+      "neem_preventive_days": 28,
+      "doses": "set_from_product_label",
+      "notes": "Needs a post to climb. Do not overwater.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.4,
+        "moisture_style": "let_dry_fully",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 40,
+        "workable_min": 20,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 12,
+        "max": 24,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          35
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 250,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove side shoots along the post; tip the stem when it reaches the top.",
+        "hard": "Thin old, crowded branches.",
+        "hard_when": "After fruiting",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "local_names": {
+        "hi": "स्ट्रॉबेरी"
+      },
+      "category": "strawberry",
+      "sun_hours": 5,
+      "ph_range": [
+        5.5,
+        6.5
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 30,
+        "sand_perlite": 0
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        },
+        "fruiting": {
+          "need": "potassium",
+          "organic": [
+            "seaweed_extract",
+            "wood_ash_small_amount"
+          ],
+          "chemical": [
+            "NPK_13_0_45",
+            "potassium_sulphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "wood_ash_small_amount"
+            ],
+            "low_cost": [
+              "potassium_sulphate"
+            ],
+            "standard": [
+              "NPK_13_0_45",
+              "seaweed_extract"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "spider mites",
+        "grey mould"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Cool-season fruit; shade in peak summer.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.85,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 6,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 3,
+        "max": 5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          15,
+          28
+        ],
+        "sow_tmin_min": 5,
+        "sow_max_month_rain_mm": 100,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove runners and old or spotted leaves.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rose (gulab)",
+      "local_names": {
+        "hi": "गुलाब"
+      },
+      "category": "flower",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 50,
+        "compost": 30,
+        "cocopeat": 10,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "magnesium",
+          "when": "any",
+          "why": "corrects yellowing between leaf veins on older leaves",
+          "organic": [
+            "magnesium_sulphate_epsom_salt"
+          ],
+          "chemical": [
+            "magnesium_sulphate_epsom_salt"
+          ]
+        }
+      ],
+      "common_pests": [
+        "aphids",
+        "black spot",
+        "powdery mildew",
+        "spider mites"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Prune after each flush. Water at the base, not on leaves.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 3,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          18,
+          32
+        ],
+        "sow_tmin_min": 8,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove spent flowers after each flush, cutting above a five-leaf set.",
+        "hard": "Cut back by a third to a half, and remove dead and thin stems.",
+        "hard_when": "Once a year after the monsoon, around October to November in most of India",
+        "caution": "Cut above an outward-facing bud; seal thick cuts.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "hibiscus",
+      "name": "Hibiscus (gudhal)",
+      "local_names": {
+        "hi": "गुड़हल"
+      },
+      "category": "flower",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        6.8
+      ],
+      "soil_mix_percent": {
+        "loam": 50,
+        "compost": 30,
+        "cocopeat": 10,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "mealybugs",
+        "aphids",
+        "whitefly"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Feeds well; high phosphorus encourages flowers.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "keep_evenly_moist",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 2,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          35
+        ],
+        "sow_tmin_min": 14,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips to make it bushy; remove spent flowers.",
+        "hard": "Cut back by about a third.",
+        "hard_when": "Late winter, before the spring flush",
+        "caution": "Flowers come on new growth.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine (chameli)",
+      "local_names": {
+        "hi": "चमेली"
+      },
+      "category": "flower",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 50,
+        "compost": 30,
+        "cocopeat": 10,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "bud worm",
+        "mites",
+        "aphids"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Prune after flowering.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 10,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 4,
+        "max": 8,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          35
+        ],
+        "sow_tmin_min": 14,
+        "sow_max_month_rain_mm": 350,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Trim long shoots after each flowering flush.",
+        "hard": "Cut back by a third to a half.",
+        "hard_when": "After the main flowering season, in the cool months",
+        "caution": "Timing depends on the jasmine type.",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "marigold",
+      "name": "Marigold (genda)",
+      "local_names": {
+        "hi": "गेंदा"
+      },
+      "category": "flower",
+      "sun_hours": 6,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 50,
+        "compost": 30,
+        "cocopeat": 10,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "spider mites",
+        "leaf miner"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Easy flowering plant; helps deter some pests.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 6,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 1.5,
+        "max": 2.5,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          18,
+          33
+        ],
+        "sow_tmin_min": 8,
+        "sow_max_month_rain_mm": 250,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch the tip at 15 to 20 cm; remove spent flowers.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "Chrysanthemum",
+      "local_names": {
+        "hi": "गुलदाउदी"
+      },
+      "category": "flower",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 50,
+        "compost": 30,
+        "cocopeat": 10,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "phosphorus",
+          "organic": [
+            "bone_meal",
+            "rock_phosphate"
+          ],
+          "chemical": [
+            "NPK_0_52_34",
+            "single_super_phosphate"
+          ],
+          "interval_days": 14,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "aphids",
+        "leaf miner",
+        "powdery mildew"
+      ],
+      "neem_preventive_days": 14,
+      "doses": "set_from_product_label",
+      "notes": "Pinch tips for a bushy plant.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.9,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "medium",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 10,
+        "workable_min": 5,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 3,
+        "max": 4,
+        "note": "Varies by variety, climate and care.",
+        "status": "draft"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          18,
+          30
+        ],
+        "sow_tmin_min": 8,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Pinch tips until buds are wanted; remove spent flowers.",
+        "hard": "Cut stems to 10 to 15 cm.",
+        "hard_when": "After flowering ends",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "money_plant",
+      "name": "Money plant",
+      "local_names": {
+        "hi": "मनी प्लांट"
+      },
+      "category": "foliage",
+      "sun_hours": 3,
+      "ph_range": [
+        6.0,
+        7.0
+      ],
+      "soil_mix_percent": {
+        "loam": 40,
+        "compost": 30,
+        "cocopeat": 20,
+        "sand_perlite": 10
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 30,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "mealybugs",
+        "root rot"
+      ],
+      "neem_preventive_days": 28,
+      "doses": "set_from_product_label",
+      "notes": "Low-feed plant. Avoid waterlogging.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.7,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 5,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": null,
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          20,
+          35
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 400,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Trim long vines any time; cut just above a leaf.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "snake_plant",
+      "name": "Snake plant",
+      "local_names": {},
+      "category": "succulent",
+      "sun_hours": 2,
+      "ph_range": [
+        6.0,
+        7.5
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 10,
+        "cocopeat": 10,
+        "sand_perlite": 50
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 60,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "root rot",
+        "mealybugs"
+      ],
+      "neem_preventive_days": null,
+      "doses": "set_from_product_label",
+      "notes": "Water sparingly.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.3,
+        "moisture_style": "let_dry_fully",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 5,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": null,
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          20,
+          35
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 200,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove damaged leaves at the base.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "aloe_vera",
+      "name": "Aloe vera",
+      "local_names": {
+        "hi": "घृतकुमारी"
+      },
+      "category": "succulent",
+      "sun_hours": 5,
+      "ph_range": [
+        6.0,
+        8.0
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 10,
+        "cocopeat": 10,
+        "sand_perlite": 50
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "neem_cake",
+            "mustard_cake",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 60,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [],
+      "common_pests": [
+        "root rot",
+        "mealybugs"
+      ],
+      "neem_preventive_days": null,
+      "doses": "set_from_product_label",
+      "notes": "Gritty mix; water only when the soil is dry.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.3,
+        "moisture_style": "let_dry_fully",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 5,
+        "workable_min": 3,
+        "small_pot_effect": "Plant stays smaller and yields less. Soil dries faster, so water more often, and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": null,
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          20,
+          35
+        ],
+        "sow_tmin_min": 12,
+        "sow_max_month_rain_mm": 150,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dry or damaged outer leaves.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    },
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "local_names": {},
+      "category": "pineapple",
+      "sun_hours": 6,
+      "ph_range": [
+        5.5,
+        6.5
+      ],
+      "soil_mix_percent": {
+        "loam": 30,
+        "compost": 20,
+        "cocopeat": 20,
+        "sand_perlite": 30
+      },
+      "stages": {
+        "vegetative": {
+          "need": "nitrogen",
+          "organic": [
+            "vermicompost",
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_19_19_19"
+          ],
+          "interval_days": 45,
+          "budget_tiers": {
+            "free_or_home": [
+              "kitchen_waste_compost",
+              "well_rotted_cow_dung"
+            ],
+            "low_cost": [
+              "vermicompost",
+              "mustard_cake",
+              "neem_cake"
+            ],
+            "standard": [
+              "NPK_19_19_19"
+            ]
+          }
+        },
+        "flowering": {
+          "need": "balanced feed, ease off nitrogen after about 16 months",
+          "organic": [
+            "well_rotted_compost"
+          ],
+          "chemical": [
+            "NPK_13_13_13"
+          ],
+          "interval_days": 45,
+          "budget_tiers": {
+            "free_or_home": [
+              "well_rotted_compost"
+            ],
+            "low_cost": [
+              "bone_meal",
+              "single_super_phosphate"
+            ],
+            "standard": [
+              "NPK_0_52_34"
+            ]
+          }
+        }
+      },
+      "extra_nutrients": [
+        {
+          "nutrient": "magnesium",
+          "when": "any",
+          "why": "pineapple feeds usually include magnesium",
+          "organic": [
+            "magnesium_sulphate_epsom_salt"
+          ],
+          "chemical": [
+            "magnesium_sulphate_epsom_salt"
+          ]
+        }
+      ],
+      "common_pests": [
+        "mealybugs",
+        "scale",
+        "nematodes",
+        "root rot",
+        "ants that protect mealybugs"
+      ],
+      "neem_preventive_days": 28,
+      "doses": "set_from_product_label",
+      "notes": "Flowering is triggered by short days, cool weather or drought. Harvest about 5 to 7 months after flowering starts. Cover ripening fruit from squirrels and birds.",
+      "review_status": "draft",
+      "water": {
+        "kc": 0.4,
+        "moisture_style": "let_top_dry",
+        "overwater_risk": "high",
+        "status": "draft"
+      },
+      "pot_litres": {
+        "ideal": 20,
+        "workable_min": 11,
+        "small_pot_effect": "Tree stays smaller and fruits less. Use a dwarf or grafted variety, and water and feed in smaller, more frequent amounts.",
+        "status": "draft (workable_min is half of ideal, except pineapple from UF/IFAS)"
+      },
+      "time_to_first_harvest_months": {
+        "min": 18,
+        "max": 24,
+        "note": "UF/IFAS gives 18 to 24 months from planting a crown, slip or sucker to harvest; larger planting material fruits sooner.",
+        "status": "UF/IFAS MG055"
+      },
+      "variety_options": [
+        "unknown"
+      ],
+      "variety_note": "Variety changes timing and size; let the user override the defaults.",
+      "user_can_override": [
+        "pot_litres",
+        "variety",
+        "planting_material",
+        "sun_hours"
+      ],
+      "climate": {
+        "sow_tmax_range": [
+          24,
+          35
+        ],
+        "sow_tmin_min": 15,
+        "sow_max_month_rain_mm": 300,
+        "status": "draft estimate; needs review by a horticulturist"
+      },
+      "pruning": {
+        "soft": "Remove dead leaves only.",
+        "hard": "none",
+        "hard_when": "",
+        "caution": "",
+        "status": "draft; timing varies by region and variety"
+      }
+    }
+  ],
+  "pest_options": [
+    {
+      "id": "cultural_controls",
+      "name": "Airflow, removing infected leaves, watering at the base, hand-picking pests",
+      "cost": "free",
+      "status": "recommended_first",
+      "evidence": "WSU and UConn both stress spacing for airflow, removing infected leaves and choosing the right plant for the place.",
+      "cautions": []
+    },
+    {
+      "id": "insecticidal_soap",
+      "name": "Ready-made insecticidal soap",
+      "cost": "low",
+      "status": "recommended_when_needed",
+      "evidence": "UC ANR says registered insecticidal soaps are effective and do not harm plants when used correctly. It says they cannot be made at home.",
+      "cautions": [
+        "Follow the label.",
+        "Spray in the evening, not in strong sun.",
+        "Spray kills beneficial insects too."
+      ]
+    },
+    {
+      "id": "neem_oil",
+      "name": "Neem oil (label-approved product)",
+      "cost": "low",
+      "status": "commonly_used_check_label",
+      "evidence": "Not verified in this review. The sources checked do not discuss neem.",
+      "cautions": [
+        "Use a labelled product at the label dose.",
+        "Spray in the evening.",
+        "Test on a few leaves first."
+      ]
+    },
+    {
+      "id": "baking_soda",
+      "name": "Baking soda spray",
+      "cost": "very low",
+      "status": "limited_evidence",
+      "evidence": "WSU: fungistatic only, short-term and inconsistent in the field, mainly studied on powdery mildew. Works better mixed with horticultural oil. Plain baking soda did not reduce mildew on lilac, marigold or rosemary. A popular claim that it prevents rose black spot is not supported.",
+      "how_to": "If the user still wants to try: no more than about 0.5% (roughly 1 level teaspoon per litre of water), only after symptoms appear, evening spraying, test on a few leaves first. This dose is the app's cautious choice from the 0.5 to 1% greenhouse range in the research, not a tested recipe.",
+      "cautions": [
+        "Even 1% caused leaf damage in studies.",
+        "Rosemary was severely damaged in a field trial.",
+        "Sodium may build up in pots.",
+        "Rain washes it off.",
+        "Does not work on white rust."
+      ]
+    },
+    {
+      "id": "cola_soda",
+      "name": "Cola or soft drinks",
+      "cost": "low",
+      "status": "not_recommended",
+      "evidence": "No evidence that it works. The claim comes from a reported story of Indian farmers around 2004, which Snopes says is unverified. One specialist suggested the sugar attracts red ants that eat larvae. Coca-Cola says there is no scientific basis.",
+      "cautions": [
+        "Sugar can attract ants and pests; ants protect mealybugs and scale (UF/IFAS).",
+        "Sugar can stress plants and soil.",
+        "Plain water is a better choice."
+      ]
+    },
+    {
+      "id": "dish_soap_spray",
+      "name": "Dish soap spray",
+      "cost": "very low",
+      "status": "not_recommended",
+      "evidence": "UC ANR and Penn State advise against it: it can strip leaf wax and burn plants, and its other ingredients are unknown.",
+      "cautions": [
+        "Use registered insecticidal soap instead."
+      ]
+    },
+    {
+      "id": "other_kitchen_mixes",
+      "name": "Other kitchen mixes (vinegar, salt, garlic, chilli)",
+      "cost": "very low",
+      "status": "unproven",
+      "evidence": "UC ANR says home remedies lack scientific studies showing they work, and they can harm plants, beneficial insects and people.",
+      "cautions": [
+        "Never store sprays in food or drink containers.",
+        "Chilli can irritate skin and eyes."
+      ]
+    }
+  ],
+  "pruning_definitions": {
+    "soft": "Light, frequent trimming of soft green growth: pinching tips, removing spent flowers, suckers and dead leaves. Low risk and done through the growing season.",
+    "hard": "Cutting back into older or woody growth, usually by a third to a half, to renew or reshape the plant. Done at most once or twice a year at the right time.",
+    "rules": [
+      "Never hard-prune in peak heat, heavy rain, or when the plant is stressed, newly repotted or diseased.",
+      "Never remove more than about a third of the plant at once unless the plant entry says so.",
+      "Never cut below the graft union on grafted plants.",
+      "Use clean, sharp tools and wipe the blades between plants.",
+      "After hard pruning, water a little less until new growth appears, then feed."
+    ]
+  }
+}

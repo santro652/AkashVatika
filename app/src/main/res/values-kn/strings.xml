@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Draft Kannada text. Needs review by a native speaker. -->
+<resources>
+    <string name="today">ಇಂದು</string>
+    <string name="garden">ತೋಟ</string>
+    <string name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="done">ಮುಗಿಯಿತು</string>
+    <string name="tomorrow">ನಾಳೆ</string>
+    <string name="in_3_days">3 ದಿನಗಳ ನಂತರ</string>
+    <string name="add_floor">ಮಹಡಿ ಸೇರಿಸಿ</string>
+    <string name="add_plant">ಗಿಡ ಸೇರಿಸಿ</string>
+    <string name="all">ಎಲ್ಲಾ</string>
+    <string name="on_track">ಸರಿಯಾಗಿದೆ</string>
+    <string name="due">ಬಾಕಿ ಇದೆ</string>
+    <string name="coming_up">ಮುಂದಿನ ಕೆಲಸಗಳು</string>
+    <string name="nothing_due">ಇಂದು ಯಾವ ಕೆಲಸವೂ ಇಲ್ಲ</string>
+    <string name="save">ಉಳಿಸಿ</string>
+    <string name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="search_plant">ಗಿಡ ಹುಡುಕಿ</string>
+    <string name="organic">ಸಾವಯವ</string>
+    <string name="chemical">ರಾಸಾಯನಿಕ</string>
+    <string name="stage_growing">ಬೆಳವಣಿಗೆ</string>
+    <string name="stage_flowering">ಹೂ ಬಿಡುವ ಹಂತ</string>
+    <string name="stage_fruiting">ಕಾಯಿ ಬಿಡುವ ಹಂತ</string>
+    <string name="floor_name">ಮಹಡಿಯ ಹೆಸರು</string>
+    <string name="fed_today">ಇಂದು ಗೊಬ್ಬರ ಹಾಕಿದೆ</string>
+</resources>
