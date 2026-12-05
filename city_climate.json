@@ -1,0 +1,8319 @@
+{
+ "version": "0.1-draft",
+ "generated_on": "2026-12-04",
+ "source": "Open-Meteo Historical Weather API (reanalysis model data on a grid of roughly 9 to 25 km, not a weather-station record). Licence CC BY 4.0; non-commercial free tier.",
+ "disclaimer": "Normals are 2016-2025 monthly averages for the city grid cell. A rooftop can be hotter and windier. Planting months come from draft temperature rules and need review by a local gardener.",
+ "definitions": {
+  "rain": "average monthly total, mm",
+  "rainy_days": "days with 2.5 mm or more",
+  "et0": "reference evapotranspiration, mm per day",
+  "hot35": "days per month with a high of 35 C or more",
+  "hot40": "40 C or more",
+  "cold10": "nights at 10 C or below",
+  "season_rule": "wet if rain >= 100 mm; hot_dry if et0 >= 5.5 or tmax >= 35; cool if tmin <= 12 or tmax <= 24; else mild"
+ },
+ "cities": {
+  "bengaluru": {
+   "name": "Bengaluru",
+   "lat": 12.97,
+   "lon": 77.59,
+   "normal_2016_2025": {
+    "tmax": [
+     27.4,
+     30.1,
+     32.7,
+     34,
+     31.5,
+     28.4,
+     27,
+     27.1,
+     27.2,
+     27.3,
+     26.9,
+     26.4
+    ],
+    "tmin": [
+     15.8,
+     16.7,
+     19.3,
+     21.2,
+     21.3,
+     20.3,
+     19.9,
+     19.6,
+     19.4,
+     18.8,
+     18,
+     16.7
+    ],
+    "rain": [
+     13,
+     4,
+     16,
+     27,
+     119,
+     136,
+     174,
+     150,
+     144,
+     154,
+     75,
+     34
+    ],
+    "rainy_days": [
+     0.9,
+     0.5,
+     1.6,
+     3.2,
+     11.5,
+     13.7,
+     18.1,
+     16.1,
+     14.4,
+     14.2,
+     5.9,
+     3
+    ],
+    "et0": [
+     4.5,
+     5.8,
+     6.3,
+     6.2,
+     4.9,
+     4.1,
+     3.6,
+     3.7,
+     3.7,
+     3.9,
+     3.7,
+     3.7
+    ],
+    "rh": [
+     65,
+     53,
+     48,
+     51,
+     69,
+     79,
+     81,
+     81,
+     81,
+     78,
+     75,
+     73
+    ],
+    "hot35": [
+     0,
+     0,
+     2.1,
+     7.7,
+     1.7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 100,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 129,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Mar",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 140,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 138,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 109,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jun",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 91,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 80,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 87,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     26.6,
+     29.7,
+     32.4,
+     35,
+     31.8,
+     29,
+     29,
+     28.3,
+     29.5,
+     28.7,
+     28.3
+    ],
+    "tmin": [
+     16.1,
+     17.2,
+     20.4,
+     22.7,
+     21.7,
+     20.7,
+     20.6,
+     20.2,
+     20.5,
+     20.1,
+     19.2
+    ],
+    "rain": [
+     4,
+     0,
+     6,
+     5,
+     93,
+     101,
+     81,
+     182,
+     121,
+     94,
+     56
+    ],
+    "et0": [
+     4.4,
+     5.6,
+     6.2,
+     6.7,
+     5.2,
+     4.4,
+     4.6,
+     4.2,
+     4.8,
+     4.5,
+     4.3
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": -0.8,
+      "tmin_diff_c": 0.3,
+      "rain_mm": 4,
+      "normal_rain_mm": 13,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": -0.4,
+      "tmin_diff_c": 0.5,
+      "rain_mm": 0,
+      "normal_rain_mm": 4,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": -0.3,
+      "tmin_diff_c": 1.1,
+      "rain_mm": 6,
+      "normal_rain_mm": 16,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": 1,
+      "tmin_diff_c": 1.5,
+      "rain_mm": 5,
+      "normal_rain_mm": 27,
+      "rain_diff_pct": -81
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 0.3,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 93,
+      "normal_rain_mm": 119,
+      "rain_diff_pct": -22
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 0.6,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 101,
+      "normal_rain_mm": 136,
+      "rain_diff_pct": -26
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 2,
+      "tmin_diff_c": 0.7,
+      "rain_mm": 81,
+      "normal_rain_mm": 174,
+      "rain_diff_pct": -53
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 0.6,
+      "rain_mm": 182,
+      "normal_rain_mm": 150,
+      "rain_diff_pct": 21
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 2.3,
+      "tmin_diff_c": 1.1,
+      "rain_mm": 121,
+      "normal_rain_mm": 144,
+      "rain_diff_pct": -16
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 1.4,
+      "tmin_diff_c": 1.3,
+      "rain_mm": 94,
+      "normal_rain_mm": 154,
+      "rain_diff_pct": -39
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 1.4,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 56,
+      "normal_rain_mm": 70,
+      "rain_diff_pct": -20
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 0.8,
+     "tmin_diff_c": 0.8,
+     "rain_total_mm": 743,
+     "normal_rain_total_mm": 1007,
+     "rain_diff_pct": -26
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "brinjal": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "cucumber": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bottle_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bitter_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "ridge_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "french_beans": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "peas": [
+     "Nov",
+     "Dec"
+    ],
+    "spinach": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "amaranth": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lettuce": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "carrot": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "radish": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "ginger": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "turmeric": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [
+     "Jan",
+     "Nov",
+     "Dec"
+    ],
+    "rose": [
+     "Jan",
+     "Feb",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Mar",
+     "Apr"
+    ],
+    "cherry_tomato": [
+     "Mar",
+     "Apr"
+    ],
+    "chilli": [
+     "Apr"
+    ],
+    "capsicum": [
+     "Feb",
+     "May"
+    ],
+    "brinjal": [],
+    "okra": [
+     "Feb",
+     "Dec"
+    ],
+    "cucumber": [
+     "Feb",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Feb",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Feb",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Feb",
+     "Dec"
+    ],
+    "french_beans": [
+     "Feb",
+     "May"
+    ],
+    "peas": [
+     "Jan"
+    ],
+    "spinach": [
+     "Feb",
+     "May"
+    ],
+    "fenugreek": [
+     "Feb",
+     "May",
+     "Jul",
+     "Oct"
+    ],
+    "coriander": [
+     "Feb",
+     "May",
+     "Jul",
+     "Oct"
+    ],
+    "amaranth": [
+     "Feb",
+     "Dec"
+    ],
+    "lettuce": [
+     "Jun",
+     "Jul",
+     "Oct"
+    ],
+    "mint": [
+     "Apr"
+    ],
+    "tulsi": [],
+    "sweet_basil": [],
+    "curry_leaf": [],
+    "lemongrass": [],
+    "spring_onion": [
+     "Feb",
+     "May"
+    ],
+    "carrot": [
+     "Jun",
+     "Jul",
+     "Oct"
+    ],
+    "radish": [
+     "Feb",
+     "May"
+    ],
+    "ginger": [
+     "Feb",
+     "Dec"
+    ],
+    "turmeric": [
+     "Feb",
+     "Dec"
+    ],
+    "lemon": [],
+    "orange": [],
+    "sweet_lime": [],
+    "mango_dwarf": [],
+    "guava": [],
+    "papaya": [],
+    "pomegranate": [],
+    "fig": [],
+    "chikoo": [],
+    "avocado": [],
+    "banana": [],
+    "grapes": [],
+    "passion_fruit": [],
+    "dragon_fruit": [],
+    "strawberry": [],
+    "rose": [
+     "Mar",
+     "Apr"
+    ],
+    "hibiscus": [],
+    "jasmine": [],
+    "marigold": [
+     "Apr"
+    ],
+    "chrysanthemum": [
+     "Feb",
+     "May"
+    ],
+    "money_plant": [],
+    "snake_plant": [],
+    "aloe_vera": [
+     "Jul",
+     "Oct"
+    ],
+    "pineapple": []
+   },
+   "annual_2016_2025": {
+    "2016": {
+     "mean_temp_c": 23.7,
+     "rain_mm": 775,
+     "days_35c_plus": 20
+    },
+    "2017": {
+     "mean_temp_c": 23.8,
+     "rain_mm": 968,
+     "days_35c_plus": 10
+    },
+    "2018": {
+     "mean_temp_c": 23.6,
+     "rain_mm": 943,
+     "days_35c_plus": 0
+    },
+    "2019": {
+     "mean_temp_c": 24.3,
+     "rain_mm": 967,
+     "days_35c_plus": 12
+    },
+    "2020": {
+     "mean_temp_c": 23.9,
+     "rain_mm": 1269,
+     "days_35c_plus": 11
+    },
+    "2021": {
+     "mean_temp_c": 23.5,
+     "rain_mm": 1441,
+     "days_35c_plus": 3
+    },
+    "2022": {
+     "mean_temp_c": 23.3,
+     "rain_mm": 1185,
+     "days_35c_plus": 3
+    },
+    "2023": {
+     "mean_temp_c": 24.1,
+     "rain_mm": 796,
+     "days_35c_plus": 4
+    },
+    "2024": {
+     "mean_temp_c": 24.6,
+     "rain_mm": 1081,
+     "days_35c_plus": 46
+    },
+    "2025": {
+     "mean_temp_c": 23.9,
+     "rain_mm": 1035,
+     "days_35c_plus": 6
+    }
+   },
+   "normal_1991_2000": {
+    "tmax": [
+     26.9,
+     29.4,
+     32.3,
+     32.5,
+     31.3,
+     27.9,
+     26.2,
+     26.2,
+     26.9,
+     26.1,
+     25.4,
+     25
+    ],
+    "tmin": [
+     14.6,
+     16.4,
+     18.4,
+     20.5,
+     20.9,
+     20.3,
+     19.7,
+     19.4,
+     18.8,
+     18.3,
+     16.9,
+     14.8
+    ],
+    "rain": [
+     5,
+     8,
+     4,
+     51,
+     124,
+     133,
+     118,
+     116,
+     122,
+     145,
+     44,
+     23
+    ],
+    "hot35": [
+     0,
+     0,
+     0.8,
+     2.4,
+     0.6,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "decade_shift_2016_2025_vs_1991_2000": {
+    "tmax_diff_c": 0.8,
+    "tmin_diff_c": 0.7,
+    "annual_rain_mm": [
+     893,
+     1046
+    ],
+    "days_35c_plus_per_year": [
+     3.8,
+     11.5
+    ]
+   }
+  },
+  "mumbai": {
+   "name": "Mumbai",
+   "lat": 19.08,
+   "lon": 72.88,
+   "normal_2016_2025": {
+    "tmax": [
+     29.4,
+     31.2,
+     32.5,
+     33.1,
+     32.7,
+     30.1,
+     27.9,
+     27.9,
+     28.4,
+     31,
+     32.2,
+     30.8
+    ],
+    "tmin": [
+     18.7,
+     19.9,
+     22.4,
+     24.7,
+     26.9,
+     26.4,
+     25.5,
+     25.3,
+     25,
+     24.4,
+     22.1,
+     20.4
+    ],
+    "rain": [
+     1,
+     0,
+     2,
+     0,
+     53,
+     453,
+     808,
+     484,
+     462,
+     115,
+     6,
+     16
+    ],
+    "rainy_days": [
+     0.1,
+     0,
+     0.1,
+     0,
+     2.9,
+     24.3,
+     30,
+     27.7,
+     22.6,
+     9,
+     0.7,
+     0.6
+    ],
+    "et0": [
+     4.3,
+     5.3,
+     5.8,
+     5.9,
+     5.5,
+     3.8,
+     2.7,
+     3.1,
+     3.2,
+     4,
+     4.5,
+     4.1
+    ],
+    "rh": [
+     63,
+     58,
+     62,
+     72,
+     75,
+     84,
+     88,
+     87,
+     88,
+     80,
+     64,
+     63
+    ],
+    "hot35": [
+     0,
+     2.1,
+     5.8,
+     4.4,
+     0.9,
+     0,
+     0,
+     0,
+     0,
+     0.8,
+     0.7,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 99,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 122,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 133,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 136,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 126,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 87,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 62,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 71,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 74,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 92,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 103,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 94,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     30.1,
+     32.5,
+     34,
+     33.4,
+     33.9,
+     32.3,
+     28.9,
+     29.1,
+     30,
+     36.1,
+     34.4
+    ],
+    "tmin": [
+     19.9,
+     22.2,
+     24.5,
+     25.9,
+     28.6,
+     27.6,
+     25.8,
+     25.8,
+     25.2,
+     26.9,
+     24
+    ],
+    "rain": [
+     1,
+     0,
+     0,
+     3,
+     17,
+     246,
+     1181,
+     310,
+     190,
+     23,
+     2
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": 0.7,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 1,
+      "normal_rain_mm": 1,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": 1.3,
+      "tmin_diff_c": 2.3,
+      "rain_mm": 0,
+      "normal_rain_mm": 0,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": 1.5,
+      "tmin_diff_c": 2.1,
+      "rain_mm": 0,
+      "normal_rain_mm": 2,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": 0.3,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 3,
+      "normal_rain_mm": 0,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 1.7,
+      "rain_mm": 17,
+      "normal_rain_mm": 53,
+      "rain_diff_pct": -68
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 2.2,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 246,
+      "normal_rain_mm": 453,
+      "rain_diff_pct": -46
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 1.0,
+      "tmin_diff_c": 0.3,
+      "rain_mm": 1181,
+      "normal_rain_mm": 808,
+      "rain_diff_pct": 46
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 0.5,
+      "rain_mm": 310,
+      "normal_rain_mm": 484,
+      "rain_diff_pct": -36
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 1.6,
+      "tmin_diff_c": 0.2,
+      "rain_mm": 190,
+      "normal_rain_mm": 462,
+      "rain_diff_pct": -59
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 5.1,
+      "tmin_diff_c": 2.5,
+      "rain_mm": 23,
+      "normal_rain_mm": 115,
+      "rain_diff_pct": -80
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 2.2,
+      "tmin_diff_c": 1.9,
+      "rain_mm": 2,
+      "normal_rain_mm": 6,
+      "rain_diff_pct": null
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 1.7,
+     "tmin_diff_c": 1.4,
+     "rain_total_mm": 1973,
+     "normal_rain_total_mm": 2384,
+     "rain_diff_pct": -17
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan"
+    ],
+    "brinjal": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "cucumber": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "french_beans": [
+     "Jan"
+    ],
+    "peas": [],
+    "spinach": [
+     "Jan"
+    ],
+    "fenugreek": [
+     "Jan"
+    ],
+    "coriander": [
+     "Jan"
+    ],
+    "amaranth": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lettuce": [],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan"
+    ],
+    "carrot": [],
+    "radish": [
+     "Jan"
+    ],
+    "ginger": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "turmeric": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Mar",
+     "Apr",
+     "May",
+     "Nov"
+    ],
+    "cherry_tomato": [
+     "Mar",
+     "Apr",
+     "May",
+     "Nov"
+    ],
+    "chilli": [
+     "Apr"
+    ],
+    "capsicum": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "brinjal": [],
+    "okra": [],
+    "cucumber": [],
+    "bottle_gourd": [],
+    "bitter_gourd": [],
+    "ridge_gourd": [],
+    "french_beans": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "peas": [],
+    "spinach": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "coriander": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "amaranth": [],
+    "lettuce": [
+     "Jan"
+    ],
+    "mint": [
+     "Apr"
+    ],
+    "tulsi": [
+     "Jun"
+    ],
+    "sweet_basil": [],
+    "curry_leaf": [
+     "Jun"
+    ],
+    "lemongrass": [
+     "Jun"
+    ],
+    "spring_onion": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "carrot": [
+     "Jan"
+    ],
+    "radish": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "ginger": [
+     "Jun"
+    ],
+    "turmeric": [
+     "Jun"
+    ],
+    "lemon": [
+     "Jun"
+    ],
+    "orange": [
+     "Jun"
+    ],
+    "sweet_lime": [
+     "Jun"
+    ],
+    "mango_dwarf": [
+     "Jun"
+    ],
+    "guava": [
+     "Jun"
+    ],
+    "papaya": [
+     "Jun"
+    ],
+    "pomegranate": [
+     "Jun"
+    ],
+    "fig": [
+     "Jun"
+    ],
+    "chikoo": [
+     "Jun"
+    ],
+    "avocado": [
+     "Jun"
+    ],
+    "banana": [
+     "Jun"
+    ],
+    "grapes": [
+     "Jun"
+    ],
+    "passion_fruit": [
+     "Jun"
+    ],
+    "dragon_fruit": [],
+    "strawberry": [
+     "Jan"
+    ],
+    "rose": [
+     "Mar",
+     "Apr",
+     "May",
+     "Nov"
+    ],
+    "hibiscus": [
+     "Jun"
+    ],
+    "jasmine": [
+     "Jun"
+    ],
+    "marigold": [
+     "Apr"
+    ],
+    "chrysanthemum": [
+     "Feb",
+     "Oct",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "snake_plant": [],
+    "aloe_vera": [],
+    "pineapple": []
+   }
+  },
+  "delhi": {
+   "name": "Delhi",
+   "lat": 28.61,
+   "lon": 77.21,
+   "normal_2016_2025": {
+    "tmax": [
+     19.3,
+     23.8,
+     29.7,
+     36.7,
+     38.7,
+     38.3,
+     33.8,
+     32.5,
+     32.6,
+     31.8,
+     26.9,
+     21.6
+    ],
+    "tmin": [
+     8,
+     11.3,
+     16.2,
+     22,
+     25.4,
+     27.7,
+     26.7,
+     26.1,
+     24.9,
+     20.1,
+     14.6,
+     9.5
+    ],
+    "rain": [
+     31,
+     20,
+     24,
+     7,
+     36,
+     69,
+     236,
+     168,
+     127,
+     20,
+     6,
+     7
+    ],
+    "rainy_days": [
+     2.9,
+     2.1,
+     2.2,
+     0.9,
+     2.5,
+     6.2,
+     18.5,
+     15.4,
+     8.5,
+     1.6,
+     0.7,
+     0.8
+    ],
+    "et0": [
+     2.2,
+     3.5,
+     5.1,
+     7.1,
+     7.1,
+     6.6,
+     4.4,
+     4.1,
+     4.2,
+     4.2,
+     3.2,
+     2.4
+    ],
+    "rh": [
+     77,
+     66,
+     53,
+     33,
+     40,
+     52,
+     77,
+     80,
+     76,
+     61,
+     61,
+     70
+    ],
+    "hot35": [
+     0,
+     0,
+     2.9,
+     21.8,
+     26.8,
+     24.1,
+     8,
+     2.6,
+     4.7,
+     1.3,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     4.4,
+     12.1,
+     10.2,
+     0.9,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     24.9,
+     10.3,
+     0.7,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.7,
+     16.7
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "cool",
+     "water_demand_vs_year_avg_pct": 49,
+     "water": "Water less often and in the morning. Soil dries slowly.",
+     "feed": "Reduce feeding for tropical and fruit plants that slow down. Winter vegetables still need regular feeds.",
+     "watch": "Powdery mildew and aphids on tender growth."
+    },
+    {
+     "month": "Feb",
+     "season": "cool",
+     "water_demand_vs_year_avg_pct": 78,
+     "water": "Water less often and in the morning. Soil dries slowly.",
+     "feed": "Reduce feeding for tropical and fruit plants that slow down. Winter vegetables still need regular feeds.",
+     "watch": "Powdery mildew and aphids on tender growth."
+    },
+    {
+     "month": "Mar",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 113,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 157,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 157,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 146,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 98,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 91,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 93,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 93,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 71,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "cool",
+     "water_demand_vs_year_avg_pct": 53,
+     "water": "Water less often and in the morning. Soil dries slowly.",
+     "feed": "Reduce feeding for tropical and fruit plants that slow down. Winter vegetables still need regular feeds.",
+     "watch": "Powdery mildew and aphids on tender growth."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     18.8,
+     26,
+     31.8,
+     36.1,
+     38.4,
+     38.3,
+     33.7,
+     32.7,
+     32.1,
+     30.7,
+     26.7
+    ],
+    "tmin": [
+     8.4,
+     13.5,
+     19.3,
+     23.7,
+     27.3,
+     27.9,
+     27.1,
+     26.3,
+     25.2,
+     21.6,
+     16.5
+    ],
+    "rain": [
+     46,
+     14,
+     24,
+     17,
+     27,
+     31,
+     263,
+     248,
+     114,
+     124,
+     0
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": -0.5,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 46,
+      "normal_rain_mm": 31,
+      "rain_diff_pct": 48
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": 2.2,
+      "tmin_diff_c": 2.2,
+      "rain_mm": 14,
+      "normal_rain_mm": 20,
+      "rain_diff_pct": -30
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": 2.1,
+      "tmin_diff_c": 3.1,
+      "rain_mm": 24,
+      "normal_rain_mm": 24,
+      "rain_diff_pct": 0
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": -0.6,
+      "tmin_diff_c": 1.7,
+      "rain_mm": 17,
+      "normal_rain_mm": 7,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": -0.3,
+      "tmin_diff_c": 1.9,
+      "rain_mm": 27,
+      "normal_rain_mm": 36,
+      "rain_diff_pct": -25
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 0.0,
+      "tmin_diff_c": 0.2,
+      "rain_mm": 31,
+      "normal_rain_mm": 69,
+      "rain_diff_pct": -55
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": -0.1,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 263,
+      "normal_rain_mm": 236,
+      "rain_diff_pct": 11
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 0.2,
+      "tmin_diff_c": 0.2,
+      "rain_mm": 248,
+      "normal_rain_mm": 168,
+      "rain_diff_pct": 48
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": -0.5,
+      "tmin_diff_c": 0.3,
+      "rain_mm": 114,
+      "normal_rain_mm": 127,
+      "rain_diff_pct": -10
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": -1.1,
+      "tmin_diff_c": 1.5,
+      "rain_mm": 124,
+      "normal_rain_mm": 20,
+      "rain_diff_pct": 520
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": -0.2,
+      "tmin_diff_c": 1.9,
+      "rain_mm": 0,
+      "normal_rain_mm": 6,
+      "rain_diff_pct": null
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 0.1,
+     "tmin_diff_c": 1.3,
+     "rain_total_mm": 908,
+     "normal_rain_total_mm": 744,
+     "rain_diff_pct": 22
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Mar",
+     "Oct",
+     "Nov"
+    ],
+    "cherry_tomato": [
+     "Mar",
+     "Oct",
+     "Nov"
+    ],
+    "chilli": [
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "capsicum": [
+     "Mar",
+     "Nov"
+    ],
+    "brinjal": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "okra": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "cucumber": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "bottle_gourd": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "bitter_gourd": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "ridge_gourd": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "french_beans": [
+     "Mar",
+     "Nov"
+    ],
+    "peas": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "spinach": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "amaranth": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "lettuce": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "sweet_basil": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "curry_leaf": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "lemongrass": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "carrot": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "radish": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "ginger": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "turmeric": [
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "lemon": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "orange": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "sweet_lime": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "mango_dwarf": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "guava": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "papaya": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "pomegranate": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "fig": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "chikoo": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "avocado": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "banana": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "grapes": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "passion_fruit": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "dragon_fruit": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "strawberry": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "jasmine": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "money_plant": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "snake_plant": [
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "aloe_vera": [
+     "Mar",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "pineapple": [
+     "Mar",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Feb",
+     "Jul",
+     "Aug",
+     "Sep"
+    ],
+    "cherry_tomato": [
+     "Feb",
+     "Jul",
+     "Aug",
+     "Sep"
+    ],
+    "chilli": [
+     "Jul"
+    ],
+    "capsicum": [
+     "Feb",
+     "Oct"
+    ],
+    "brinjal": [
+     "Nov"
+    ],
+    "okra": [
+     "Mar",
+     "Apr"
+    ],
+    "cucumber": [
+     "Mar",
+     "Apr"
+    ],
+    "bottle_gourd": [
+     "Mar",
+     "Apr"
+    ],
+    "bitter_gourd": [
+     "Mar",
+     "Apr"
+    ],
+    "ridge_gourd": [
+     "Mar",
+     "Apr"
+    ],
+    "french_beans": [
+     "Feb",
+     "Oct"
+    ],
+    "peas": [],
+    "spinach": [
+     "Oct"
+    ],
+    "fenugreek": [
+     "Oct"
+    ],
+    "coriander": [
+     "Oct"
+    ],
+    "amaranth": [
+     "Mar",
+     "May",
+     "Jun"
+    ],
+    "lettuce": [
+     "Mar"
+    ],
+    "mint": [
+     "Jul"
+    ],
+    "tulsi": [
+     "Apr"
+    ],
+    "sweet_basil": [],
+    "curry_leaf": [
+     "Apr",
+     "Nov"
+    ],
+    "lemongrass": [
+     "Apr",
+     "Nov"
+    ],
+    "spring_onion": [
+     "Oct"
+    ],
+    "carrot": [
+     "Mar"
+    ],
+    "radish": [
+     "Oct"
+    ],
+    "ginger": [
+     "Mar",
+     "Apr"
+    ],
+    "turmeric": [
+     "Mar",
+     "Apr"
+    ],
+    "lemon": [
+     "Feb"
+    ],
+    "orange": [
+     "Feb"
+    ],
+    "sweet_lime": [
+     "Feb"
+    ],
+    "mango_dwarf": [
+     "Feb"
+    ],
+    "guava": [
+     "Feb"
+    ],
+    "papaya": [
+     "Feb"
+    ],
+    "pomegranate": [
+     "Feb"
+    ],
+    "fig": [
+     "Feb"
+    ],
+    "chikoo": [
+     "Feb"
+    ],
+    "avocado": [
+     "Feb"
+    ],
+    "banana": [
+     "Apr",
+     "Nov"
+    ],
+    "grapes": [
+     "Feb"
+    ],
+    "passion_fruit": [
+     "Feb"
+    ],
+    "dragon_fruit": [
+     "Apr",
+     "Nov"
+    ],
+    "strawberry": [
+     "Mar"
+    ],
+    "rose": [
+     "Jul",
+     "Aug",
+     "Sep"
+    ],
+    "hibiscus": [
+     "Apr"
+    ],
+    "jasmine": [
+     "Apr"
+    ],
+    "marigold": [
+     "Jul"
+    ],
+    "chrysanthemum": [
+     "Oct"
+    ],
+    "money_plant": [
+     "Feb",
+     "Apr"
+    ],
+    "snake_plant": [
+     "Feb",
+     "Apr",
+     "Jul"
+    ],
+    "aloe_vera": [
+     "Feb",
+     "Apr",
+     "Aug"
+    ],
+    "pineapple": [
+     "Apr",
+     "Nov"
+    ]
+   }
+  },
+  "chennai": {
+   "name": "Chennai",
+   "lat": 13.08,
+   "lon": 80.27,
+   "normal_2016_2025": {
+    "tmax": [
+     28.1,
+     29.8,
+     31.9,
+     33.8,
+     35.1,
+     35.4,
+     33.8,
+     33.2,
+     32.4,
+     30.8,
+     28.8,
+     28
+    ],
+    "tmin": [
+     22.1,
+     22.2,
+     24.2,
+     26.6,
+     27.8,
+     27.7,
+     26.6,
+     26.1,
+     25.8,
+     24.9,
+     23.9,
+     23.1
+    ],
+    "rain": [
+     29,
+     5,
+     11,
+     10,
+     83,
+     69,
+     117,
+     149,
+     152,
+     218,
+     323,
+     190
+    ],
+    "rainy_days": [
+     2.7,
+     0.3,
+     0.9,
+     1,
+     4.5,
+     7,
+     12.1,
+     14.3,
+     15.8,
+     16,
+     15.8,
+     8.4
+    ],
+    "et0": [
+     4,
+     4.8,
+     5.4,
+     5.8,
+     5.8,
+     5.7,
+     5.1,
+     4.9,
+     4.6,
+     4,
+     3.4,
+     3.6
+    ],
+    "rh": [
+     75,
+     74,
+     75,
+     75,
+     72,
+     67,
+     70,
+     73,
+     77,
+     81,
+     82,
+     78
+    ],
+    "hot35": [
+     0,
+     0,
+     1,
+     6.3,
+     15.2,
+     18.1,
+     11,
+     5.6,
+     2.7,
+     0,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     0,
+     1.2,
+     0,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 84,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 101,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 113,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 122,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 122,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 120,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 107,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 103,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 97,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 84,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Nov",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 71,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Dec",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 76,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     27.4,
+     29.6,
+     32.5,
+     35,
+     36,
+     36.6,
+     36.3,
+     35,
+     34.2,
+     32,
+     30.3
+    ],
+    "tmin": [
+     22.5,
+     23.2,
+     24.7,
+     27.4,
+     28.6,
+     28.3,
+     28,
+     26.8,
+     26.3,
+     26.3,
+     24.8
+    ],
+    "rain": [
+     104,
+     5,
+     6,
+     7,
+     44,
+     91,
+     68,
+     113,
+     106,
+     265,
+     123
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": -0.7,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 104,
+      "normal_rain_mm": 29,
+      "rain_diff_pct": 259
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": -0.2,
+      "tmin_diff_c": 1.0,
+      "rain_mm": 5,
+      "normal_rain_mm": 5,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": 0.6,
+      "tmin_diff_c": 0.5,
+      "rain_mm": 6,
+      "normal_rain_mm": 11,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 7,
+      "normal_rain_mm": 10,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 0.9,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 44,
+      "normal_rain_mm": 83,
+      "rain_diff_pct": -47
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 0.6,
+      "rain_mm": 91,
+      "normal_rain_mm": 69,
+      "rain_diff_pct": 32
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 2.5,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 68,
+      "normal_rain_mm": 117,
+      "rain_diff_pct": -42
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 1.8,
+      "tmin_diff_c": 0.7,
+      "rain_mm": 113,
+      "normal_rain_mm": 149,
+      "rain_diff_pct": -24
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 1.8,
+      "tmin_diff_c": 0.5,
+      "rain_mm": 106,
+      "normal_rain_mm": 152,
+      "rain_diff_pct": -30
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 265,
+      "normal_rain_mm": 218,
+      "rain_diff_pct": 22
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 1.5,
+      "tmin_diff_c": 0.9,
+      "rain_mm": 123,
+      "normal_rain_mm": 301,
+      "rain_diff_pct": -59
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 1.1,
+     "tmin_diff_c": 0.8,
+     "rain_total_mm": 932,
+     "normal_rain_total_mm": 1144,
+     "rain_diff_pct": -19
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Sep",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "brinjal": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "okra": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "cucumber": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "french_beans": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "peas": [],
+    "spinach": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Feb"
+    ],
+    "coriander": [
+     "Jan",
+     "Feb"
+    ],
+    "amaranth": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "lettuce": [],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "carrot": [],
+    "radish": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "ginger": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "turmeric": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "strawberry": [],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Sep",
+     "Oct",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug"
+    ],
+    "pineapple": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "cherry_tomato": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "chilli": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Oct"
+    ],
+    "capsicum": [
+     "Mar",
+     "Oct"
+    ],
+    "brinjal": [
+     "May",
+     "Jun",
+     "Nov"
+    ],
+    "okra": [
+     "Nov"
+    ],
+    "cucumber": [
+     "May",
+     "Jun",
+     "Nov"
+    ],
+    "bottle_gourd": [
+     "Nov"
+    ],
+    "bitter_gourd": [
+     "Nov"
+    ],
+    "ridge_gourd": [
+     "Nov"
+    ],
+    "french_beans": [
+     "Mar",
+     "Oct"
+    ],
+    "peas": [
+     "Jan"
+    ],
+    "spinach": [
+     "Mar",
+     "Oct"
+    ],
+    "fenugreek": [
+     "Mar",
+     "Dec"
+    ],
+    "coriander": [
+     "Mar",
+     "Dec"
+    ],
+    "amaranth": [
+     "Nov"
+    ],
+    "lettuce": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "mint": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Nov"
+    ],
+    "tulsi": [],
+    "sweet_basil": [
+     "May",
+     "Jun",
+     "Nov"
+    ],
+    "curry_leaf": [],
+    "lemongrass": [],
+    "spring_onion": [
+     "Mar",
+     "Oct"
+    ],
+    "carrot": [
+     "Jan",
+     "Feb",
+     "Dec"
+    ],
+    "radish": [
+     "Mar",
+     "Oct"
+    ],
+    "ginger": [],
+    "turmeric": [],
+    "lemon": [
+     "May",
+     "Jun"
+    ],
+    "orange": [
+     "May",
+     "Jun"
+    ],
+    "sweet_lime": [
+     "May",
+     "Jun"
+    ],
+    "mango_dwarf": [
+     "May",
+     "Jun"
+    ],
+    "guava": [
+     "May",
+     "Jun"
+    ],
+    "papaya": [
+     "May",
+     "Jun"
+    ],
+    "pomegranate": [
+     "May",
+     "Jun"
+    ],
+    "fig": [
+     "May",
+     "Jun"
+    ],
+    "chikoo": [
+     "May",
+     "Jun"
+    ],
+    "avocado": [
+     "May",
+     "Jun"
+    ],
+    "banana": [
+     "May",
+     "Jun"
+    ],
+    "grapes": [
+     "May",
+     "Jun"
+    ],
+    "passion_fruit": [
+     "May",
+     "Jun"
+    ],
+    "dragon_fruit": [
+     "May",
+     "Jun",
+     "Nov"
+    ],
+    "strawberry": [
+     "Jan",
+     "Feb"
+    ],
+    "rose": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "hibiscus": [
+     "May",
+     "Jun"
+    ],
+    "jasmine": [
+     "May",
+     "Jun"
+    ],
+    "marigold": [
+     "Apr",
+     "Jul",
+     "Aug",
+     "Nov"
+    ],
+    "chrysanthemum": [
+     "Mar",
+     "Oct"
+    ],
+    "money_plant": [
+     "May",
+     "Jun"
+    ],
+    "snake_plant": [
+     "May",
+     "Jun",
+     "Oct"
+    ],
+    "aloe_vera": [
+     "May",
+     "Jun",
+     "Sep",
+     "Dec"
+    ],
+    "pineapple": [
+     "May",
+     "Jun",
+     "Nov"
+    ]
+   }
+  },
+  "hyderabad": {
+   "name": "Hyderabad",
+   "lat": 17.39,
+   "lon": 78.49,
+   "normal_2016_2025": {
+    "tmax": [
+     28.5,
+     31.5,
+     34.7,
+     36.7,
+     36.7,
+     32.3,
+     28.9,
+     28.8,
+     28.7,
+     29.5,
+     29.1,
+     27.9
+    ],
+    "tmin": [
+     16.6,
+     18.3,
+     21.3,
+     24.1,
+     25.5,
+     24.3,
+     23,
+     22.7,
+     22.4,
+     21,
+     18.7,
+     16.9
+    ],
+    "rain": [
+     6,
+     3,
+     9,
+     16,
+     35,
+     136,
+     231,
+     179,
+     189,
+     94,
+     16,
+     9
+    ],
+    "rainy_days": [
+     0.5,
+     0.2,
+     0.6,
+     1.6,
+     3.4,
+     12.9,
+     17.1,
+     14.8,
+     16.2,
+     9.9,
+     1.6,
+     0.9
+    ],
+    "et0": [
+     4.1,
+     5.2,
+     6,
+     6.3,
+     6.3,
+     4.9,
+     3.7,
+     3.8,
+     3.6,
+     4,
+     4.1,
+     3.8
+    ],
+    "rh": [
+     60,
+     49,
+     43,
+     44,
+     49,
+     68,
+     79,
+     80,
+     82,
+     74,
+     64,
+     63
+    ],
+    "hot35": [
+     0,
+     0.6,
+     13.4,
+     24.5,
+     25.6,
+     6.8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     1.5,
+     1.5,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 88,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 112,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 129,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 135,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 135,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 105,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 80,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 77,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 86,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 88,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 82,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     28,
+     29.8,
+     33.7,
+     37.1,
+     37,
+     33.4,
+     29.9,
+     29.7,
+     31.1,
+     32.3,
+     29.6
+    ],
+    "tmin": [
+     18.1,
+     19.4,
+     22.7,
+     26.5,
+     26.9,
+     25.4,
+     23.6,
+     23.5,
+     24,
+     23.9,
+     21
+    ],
+    "rain": [
+     0,
+     6,
+     8,
+     3,
+     17,
+     49,
+     167,
+     65,
+     76,
+     19,
+     12
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": -0.5,
+      "tmin_diff_c": 1.5,
+      "rain_mm": 0,
+      "normal_rain_mm": 6,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": -1.7,
+      "tmin_diff_c": 1.1,
+      "rain_mm": 6,
+      "normal_rain_mm": 3,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": -1.0,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 8,
+      "normal_rain_mm": 9,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": 0.4,
+      "tmin_diff_c": 2.4,
+      "rain_mm": 3,
+      "normal_rain_mm": 16,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 0.3,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 17,
+      "normal_rain_mm": 35,
+      "rain_diff_pct": -51
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 1.1,
+      "tmin_diff_c": 1.1,
+      "rain_mm": 49,
+      "normal_rain_mm": 136,
+      "rain_diff_pct": -64
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 1.0,
+      "tmin_diff_c": 0.6,
+      "rain_mm": 167,
+      "normal_rain_mm": 231,
+      "rain_diff_pct": -28
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 0.9,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 65,
+      "normal_rain_mm": 179,
+      "rain_diff_pct": -64
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 2.4,
+      "tmin_diff_c": 1.6,
+      "rain_mm": 76,
+      "normal_rain_mm": 189,
+      "rain_diff_pct": -60
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 2.8,
+      "tmin_diff_c": 2.9,
+      "rain_mm": 19,
+      "normal_rain_mm": 94,
+      "rain_diff_pct": -80
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 0.5,
+      "tmin_diff_c": 2.3,
+      "rain_mm": 12,
+      "normal_rain_mm": 15,
+      "rain_diff_pct": null
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 0.6,
+     "tmin_diff_c": 1.6,
+     "rain_total_mm": 422,
+     "normal_rain_total_mm": 913,
+     "rain_diff_pct": -54
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "brinjal": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "cucumber": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bottle_gourd": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bitter_gourd": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "ridge_gourd": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "french_beans": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "peas": [],
+    "spinach": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "amaranth": [
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lettuce": [
+     "Dec"
+    ],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "carrot": [
+     "Dec"
+    ],
+    "radish": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "ginger": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "turmeric": [
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [
+     "Dec"
+    ],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Jun",
+     "Jul"
+    ],
+    "cherry_tomato": [
+     "Jun",
+     "Jul"
+    ],
+    "chilli": [
+     "Mar",
+     "Jul"
+    ],
+    "capsicum": [
+     "Feb",
+     "Jul"
+    ],
+    "brinjal": [
+     "Mar"
+    ],
+    "okra": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "cucumber": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "french_beans": [
+     "Feb",
+     "Jul"
+    ],
+    "peas": [
+     "Jan",
+     "Dec"
+    ],
+    "spinach": [
+     "Feb",
+     "Jul"
+    ],
+    "fenugreek": [
+     "Feb",
+     "Aug",
+     "Sep"
+    ],
+    "coriander": [
+     "Feb",
+     "Aug",
+     "Sep"
+    ],
+    "amaranth": [
+     "Jan",
+     "Dec"
+    ],
+    "lettuce": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "mint": [
+     "Mar"
+    ],
+    "tulsi": [
+     "Apr",
+     "May"
+    ],
+    "sweet_basil": [
+     "Mar"
+    ],
+    "curry_leaf": [
+     "Apr",
+     "May"
+    ],
+    "lemongrass": [
+     "Apr",
+     "May"
+    ],
+    "spring_onion": [
+     "Feb",
+     "Jul"
+    ],
+    "carrot": [
+     "Jan",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "radish": [
+     "Feb",
+     "Jul"
+    ],
+    "ginger": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "turmeric": [
+     "Jan",
+     "Apr",
+     "May",
+     "Dec"
+    ],
+    "lemon": [
+     "Mar"
+    ],
+    "orange": [
+     "Mar"
+    ],
+    "sweet_lime": [
+     "Mar"
+    ],
+    "mango_dwarf": [
+     "Mar"
+    ],
+    "guava": [
+     "Mar"
+    ],
+    "papaya": [
+     "Mar"
+    ],
+    "pomegranate": [
+     "Mar"
+    ],
+    "fig": [
+     "Mar"
+    ],
+    "chikoo": [
+     "Mar"
+    ],
+    "avocado": [
+     "Mar"
+    ],
+    "banana": [
+     "Apr",
+     "May"
+    ],
+    "grapes": [
+     "Mar"
+    ],
+    "passion_fruit": [
+     "Mar"
+    ],
+    "dragon_fruit": [
+     "Apr",
+     "May"
+    ],
+    "strawberry": [
+     "Jan",
+     "Oct",
+     "Nov"
+    ],
+    "rose": [
+     "Jun",
+     "Jul"
+    ],
+    "hibiscus": [
+     "Apr",
+     "May"
+    ],
+    "jasmine": [
+     "Apr",
+     "May"
+    ],
+    "marigold": [
+     "Mar"
+    ],
+    "chrysanthemum": [
+     "Feb",
+     "Jul"
+    ],
+    "money_plant": [
+     "Apr",
+     "May"
+    ],
+    "snake_plant": [
+     "Apr",
+     "May",
+     "Jul"
+    ],
+    "aloe_vera": [
+     "Apr",
+     "May",
+     "Aug",
+     "Sep"
+    ],
+    "pineapple": [
+     "Apr",
+     "May"
+    ]
+   }
+  },
+  "kolkata": {
+   "name": "Kolkata",
+   "lat": 22.57,
+   "lon": 88.36,
+   "normal_2016_2025": {
+    "tmax": [
+     25.2,
+     29.1,
+     33.1,
+     36,
+     34.5,
+     33.3,
+     31.6,
+     31.4,
+     31.2,
+     30.9,
+     28.8,
+     25.7
+    ],
+    "tmin": [
+     13.6,
+     17.2,
+     21.6,
+     25.4,
+     26.4,
+     27.1,
+     26.4,
+     26,
+     25.8,
+     23.9,
+     19,
+     15.1
+    ],
+    "rain": [
+     13,
+     28,
+     40,
+     71,
+     164,
+     253,
+     365,
+     393,
+     314,
+     190,
+     34,
+     26
+    ],
+    "rainy_days": [
+     1.2,
+     2,
+     3.9,
+     7.1,
+     12.3,
+     19.4,
+     26,
+     26.7,
+     23.5,
+     12.7,
+     1.6,
+     1.3
+    ],
+    "et0": [
+     3,
+     3.8,
+     4.7,
+     5.5,
+     4.9,
+     4.2,
+     3.6,
+     3.4,
+     3.3,
+     3.4,
+     3.3,
+     2.8
+    ],
+    "rh": [
+     72,
+     67,
+     68,
+     70,
+     77,
+     82,
+     86,
+     87,
+     87,
+     83,
+     73,
+     73
+    ],
+    "hot35": [
+     0,
+     0.3,
+     7.7,
+     19.9,
+     13.9,
+     7.5,
+     0,
+     0,
+     0,
+     0.2,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0.2,
+     2.5,
+     0.5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     1.3,
+     0.2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.3
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 78,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 99,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 123,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 144,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 128,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jun",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 110,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 94,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 89,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 86,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 89,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 86,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 73,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     25.4,
+     29.3,
+     32.4,
+     35.1,
+     34,
+     34.4,
+     31.1,
+     31.7,
+     31.7,
+     32.3,
+     28.6
+    ],
+    "tmin": [
+     13.9,
+     17.3,
+     22.6,
+     25.5,
+     25.9,
+     27.2,
+     26,
+     26.4,
+     26.2,
+     25.4,
+     21.9
+    ],
+    "rain": [
+     0,
+     14,
+     126,
+     105,
+     173,
+     268,
+     541,
+     407,
+     357,
+     65,
+     120
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": 0.2,
+      "tmin_diff_c": 0.3,
+      "rain_mm": 0,
+      "normal_rain_mm": 13,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": 0.2,
+      "tmin_diff_c": 0.1,
+      "rain_mm": 14,
+      "normal_rain_mm": 28,
+      "rain_diff_pct": -50
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": -0.7,
+      "tmin_diff_c": 1.0,
+      "rain_mm": 126,
+      "normal_rain_mm": 40,
+      "rain_diff_pct": 215
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": -0.9,
+      "tmin_diff_c": 0.1,
+      "rain_mm": 105,
+      "normal_rain_mm": 71,
+      "rain_diff_pct": 48
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": -0.5,
+      "tmin_diff_c": -0.5,
+      "rain_mm": 173,
+      "normal_rain_mm": 164,
+      "rain_diff_pct": 5
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 1.1,
+      "tmin_diff_c": 0.1,
+      "rain_mm": 268,
+      "normal_rain_mm": 253,
+      "rain_diff_pct": 6
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": -0.5,
+      "tmin_diff_c": -0.4,
+      "rain_mm": 541,
+      "normal_rain_mm": 365,
+      "rain_diff_pct": 48
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 0.3,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 407,
+      "normal_rain_mm": 393,
+      "rain_diff_pct": 4
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 0.5,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 357,
+      "normal_rain_mm": 314,
+      "rain_diff_pct": 14
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 1.4,
+      "tmin_diff_c": 1.5,
+      "rain_mm": 65,
+      "normal_rain_mm": 190,
+      "rain_diff_pct": -66
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": -0.2,
+      "tmin_diff_c": 2.9,
+      "rain_mm": 120,
+      "normal_rain_mm": 32,
+      "rain_diff_pct": 278
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 0.1,
+     "tmin_diff_c": 0.5,
+     "rain_total_mm": 2176,
+     "normal_rain_total_mm": 1863,
+     "rain_diff_pct": 17
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chilli": [
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "brinjal": [
+     "Feb",
+     "Mar",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "cucumber": [
+     "Mar",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "bottle_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "bitter_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "ridge_gourd": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "french_beans": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "peas": [
+     "Jan",
+     "Dec"
+    ],
+    "spinach": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "amaranth": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov"
+    ],
+    "lettuce": [
+     "Jan",
+     "Dec"
+    ],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Feb",
+     "Mar",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "carrot": [
+     "Jan",
+     "Dec"
+    ],
+    "radish": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "ginger": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "turmeric": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Feb",
+     "Mar",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [
+     "Jan",
+     "Dec"
+    ],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Mar",
+     "Jun"
+    ],
+    "cherry_tomato": [
+     "Mar",
+     "Jun"
+    ],
+    "chilli": [
+     "Jan",
+     "Mar",
+     "May",
+     "Jun"
+    ],
+    "capsicum": [
+     "Oct"
+    ],
+    "brinjal": [
+     "Jan",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep"
+    ],
+    "okra": [
+     "Feb",
+     "Jul",
+     "Sep"
+    ],
+    "cucumber": [
+     "Feb",
+     "Apr",
+     "Jul",
+     "Sep"
+    ],
+    "bottle_gourd": [
+     "Feb",
+     "Jul",
+     "Sep"
+    ],
+    "bitter_gourd": [
+     "Feb",
+     "Jul",
+     "Sep"
+    ],
+    "ridge_gourd": [
+     "Feb",
+     "Jul",
+     "Sep"
+    ],
+    "french_beans": [
+     "Oct"
+    ],
+    "peas": [
+     "Nov"
+    ],
+    "spinach": [
+     "Oct"
+    ],
+    "fenugreek": [
+     "Oct"
+    ],
+    "coriander": [
+     "Oct"
+    ],
+    "amaranth": [
+     "Feb",
+     "Jul",
+     "Sep"
+    ],
+    "lettuce": [
+     "Feb",
+     "Nov"
+    ],
+    "mint": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Sep"
+    ],
+    "tulsi": [
+     "Jan",
+     "Jul",
+     "Aug"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Apr",
+     "May",
+     "Jun",
+     "Sep"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Jul",
+     "Aug"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Jul",
+     "Aug"
+    ],
+    "spring_onion": [
+     "Oct"
+    ],
+    "carrot": [
+     "Feb",
+     "Nov"
+    ],
+    "radish": [
+     "Oct"
+    ],
+    "ginger": [
+     "Feb",
+     "Jul",
+     "Aug"
+    ],
+    "turmeric": [
+     "Feb",
+     "Jul",
+     "Aug"
+    ],
+    "lemon": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "orange": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "sweet_lime": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "mango_dwarf": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "guava": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "papaya": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "pomegranate": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "fig": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "chikoo": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "avocado": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "banana": [
+     "Jan",
+     "Apr",
+     "Jul",
+     "Aug"
+    ],
+    "grapes": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "passion_fruit": [
+     "Apr",
+     "May",
+     "Jul",
+     "Aug"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Apr",
+     "Jun",
+     "Sep"
+    ],
+    "strawberry": [
+     "Feb",
+     "Nov"
+    ],
+    "rose": [
+     "Mar",
+     "Jun"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Apr",
+     "Jul",
+     "Aug"
+    ],
+    "jasmine": [
+     "Jan",
+     "Apr",
+     "Jul",
+     "Aug"
+    ],
+    "marigold": [
+     "Mar",
+     "May",
+     "Jun",
+     "Sep"
+    ],
+    "chrysanthemum": [
+     "Oct"
+    ],
+    "money_plant": [
+     "Apr"
+    ],
+    "snake_plant": [
+     "Apr",
+     "Jun"
+    ],
+    "aloe_vera": [
+     "Apr",
+     "May",
+     "Oct"
+    ],
+    "pineapple": [
+     "Jan",
+     "Apr",
+     "Jul",
+     "Sep"
+    ]
+   }
+  },
+  "pune": {
+   "name": "Pune",
+   "lat": 18.52,
+   "lon": 73.86,
+   "normal_2016_2025": {
+    "tmax": [
+     29.1,
+     32,
+     34.9,
+     37.7,
+     35.9,
+     30,
+     26.5,
+     26.6,
+     27.4,
+     29.2,
+     29.4,
+     28.6
+    ],
+    "tmin": [
+     15.3,
+     17.1,
+     19.9,
+     22.3,
+     22.9,
+     22.9,
+     22.3,
+     21.8,
+     21.3,
+     20.3,
+     17.7,
+     16
+    ],
+    "rain": [
+     3,
+     1,
+     3,
+     5,
+     40,
+     202,
+     289,
+     216,
+     250,
+     105,
+     13,
+     10
+    ],
+    "rainy_days": [
+     0.5,
+     0.2,
+     0.4,
+     0.7,
+     3.1,
+     16.2,
+     23.3,
+     15.9,
+     17,
+     9.6,
+     1.1,
+     0.6
+    ],
+    "et0": [
+     4.1,
+     5.2,
+     6.1,
+     6.9,
+     6.4,
+     4.1,
+     2.9,
+     3.3,
+     3.3,
+     3.8,
+     4.1,
+     3.8
+    ],
+    "rh": [
+     55,
+     43,
+     38,
+     41,
+     59,
+     79,
+     86,
+     85,
+     86,
+     75,
+     60,
+     59
+    ],
+    "hot35": [
+     0,
+     1.1,
+     14.3,
+     27.7,
+     21.1,
+     2.8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     0,
+     3.1,
+     1.2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0.3,
+     0.1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.2
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 91,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 116,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 136,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 153,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 142,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 91,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 64,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 73,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 73,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 84,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 91,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 84,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     29.2,
+     31.8,
+     35.3,
+     37.4,
+     37.1,
+     33.4,
+     27,
+     27.4,
+     29.5,
+     33,
+     30.4
+    ],
+    "tmin": [
+     16.1,
+     18.5,
+     21.3,
+     23.3,
+     24.4,
+     23.8,
+     22.6,
+     22.5,
+     22,
+     22.7,
+     18.9
+    ],
+    "rain": [
+     4,
+     0,
+     1,
+     4,
+     20,
+     102,
+     403,
+     108,
+     92,
+     11,
+     6
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": 0.1,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 4,
+      "normal_rain_mm": 3,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": -0.2,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 0,
+      "normal_rain_mm": 1,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": 0.4,
+      "tmin_diff_c": 1.4,
+      "rain_mm": 1,
+      "normal_rain_mm": 3,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": -0.3,
+      "tmin_diff_c": 1.0,
+      "rain_mm": 4,
+      "normal_rain_mm": 5,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 1.5,
+      "rain_mm": 20,
+      "normal_rain_mm": 40,
+      "rain_diff_pct": -50
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 3.4,
+      "tmin_diff_c": 0.9,
+      "rain_mm": 102,
+      "normal_rain_mm": 202,
+      "rain_diff_pct": -50
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 0.5,
+      "tmin_diff_c": 0.3,
+      "rain_mm": 403,
+      "normal_rain_mm": 289,
+      "rain_diff_pct": 39
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 0.8,
+      "tmin_diff_c": 0.7,
+      "rain_mm": 108,
+      "normal_rain_mm": 216,
+      "rain_diff_pct": -50
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 2.1,
+      "tmin_diff_c": 0.7,
+      "rain_mm": 92,
+      "normal_rain_mm": 250,
+      "rain_diff_pct": -63
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 3.8,
+      "tmin_diff_c": 2.4,
+      "rain_mm": 11,
+      "normal_rain_mm": 105,
+      "rain_diff_pct": -90
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 1.0,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 6,
+      "normal_rain_mm": 12,
+      "rain_diff_pct": null
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 1.2,
+     "tmin_diff_c": 1.1,
+     "rain_total_mm": 751,
+     "normal_rain_total_mm": 1126,
+     "rain_diff_pct": -33
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "brinjal": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "cucumber": [
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "bottle_gourd": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "bitter_gourd": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "ridge_gourd": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "french_beans": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "peas": [],
+    "spinach": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "amaranth": [
+     "Mar",
+     "Apr",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "lettuce": [],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "carrot": [],
+    "radish": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "ginger": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "turmeric": [
+     "Mar",
+     "May",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Jun",
+     "Jul",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "cherry_tomato": [
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "chilli": [
+     "Mar",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "capsicum": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "brinjal": [
+     "Mar",
+     "May",
+     "Jul"
+    ],
+    "okra": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "cucumber": [
+     "Feb",
+     "May",
+     "Nov",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "french_beans": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "peas": [
+     "Dec"
+    ],
+    "spinach": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "fenugreek": [
+     "Feb"
+    ],
+    "coriander": [
+     "Feb"
+    ],
+    "amaranth": [
+     "Feb",
+     "Nov",
+     "Dec"
+    ],
+    "lettuce": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mint": [
+     "Mar"
+    ],
+    "tulsi": [
+     "Apr"
+    ],
+    "sweet_basil": [
+     "Mar",
+     "May",
+     "Jul"
+    ],
+    "curry_leaf": [
+     "Apr"
+    ],
+    "lemongrass": [
+     "Apr"
+    ],
+    "spring_onion": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "carrot": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "radish": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "ginger": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "turmeric": [
+     "Feb",
+     "Apr",
+     "Nov",
+     "Dec"
+    ],
+    "lemon": [
+     "Mar",
+     "May"
+    ],
+    "orange": [
+     "Mar",
+     "May"
+    ],
+    "sweet_lime": [
+     "Mar",
+     "May"
+    ],
+    "mango_dwarf": [
+     "Mar",
+     "May"
+    ],
+    "guava": [
+     "Mar",
+     "May"
+    ],
+    "papaya": [
+     "Mar",
+     "May"
+    ],
+    "pomegranate": [
+     "Mar",
+     "May"
+    ],
+    "fig": [
+     "Mar",
+     "May"
+    ],
+    "chikoo": [
+     "Mar",
+     "May"
+    ],
+    "avocado": [
+     "Mar",
+     "May"
+    ],
+    "banana": [
+     "May"
+    ],
+    "grapes": [
+     "Mar",
+     "May"
+    ],
+    "passion_fruit": [
+     "Mar",
+     "May"
+    ],
+    "dragon_fruit": [
+     "May",
+     "Jul"
+    ],
+    "strawberry": [
+     "Jan",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "rose": [
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "hibiscus": [
+     "May"
+    ],
+    "jasmine": [
+     "May"
+    ],
+    "marigold": [
+     "Mar",
+     "Jul"
+    ],
+    "chrysanthemum": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "money_plant": [
+     "May"
+    ],
+    "snake_plant": [
+     "May",
+     "Jun",
+     "Aug",
+     "Sep"
+    ],
+    "aloe_vera": [
+     "May"
+    ],
+    "pineapple": [
+     "May"
+    ]
+   }
+  },
+  "ahmedabad": {
+   "name": "Ahmedabad",
+   "lat": 23.03,
+   "lon": 72.58,
+   "normal_2016_2025": {
+    "tmax": [
+     27.4,
+     31.2,
+     35.6,
+     39.8,
+     41,
+     38,
+     32.2,
+     31.1,
+     31.7,
+     33.5,
+     31.7,
+     28.4
+    ],
+    "tmin": [
+     14,
+     16.8,
+     21.2,
+     25.3,
+     27.7,
+     28.1,
+     26.1,
+     25.3,
+     24.9,
+     22.9,
+     19.1,
+     16.1
+    ],
+    "rain": [
+     1,
+     0,
+     2,
+     2,
+     14,
+     89,
+     423,
+     307,
+     177,
+     41,
+     8,
+     3
+    ],
+    "rainy_days": [
+     0.1,
+     0,
+     0.4,
+     0.1,
+     0.6,
+     6.6,
+     18.2,
+     15.7,
+     11.2,
+     2.8,
+     0.3,
+     0.5
+    ],
+    "et0": [
+     4,
+     5.2,
+     6.6,
+     7.8,
+     8,
+     6.3,
+     3.8,
+     3.5,
+     3.9,
+     4.6,
+     4.4,
+     3.9
+    ],
+    "rh": [
+     53,
+     41,
+     32,
+     31,
+     43,
+     60,
+     80,
+     82,
+     80,
+     61,
+     50,
+     53
+    ],
+    "hot35": [
+     0,
+     1.8,
+     18.8,
+     29.6,
+     29.7,
+     23.5,
+     4.1,
+     0.2,
+     1.5,
+     8.2,
+     0.5,
+     0
+    ],
+    "hot40": [
+     0,
+     0,
+     2.2,
+     15.4,
+     24.6,
+     10.5,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cold10": [
+     0.5,
+     0.2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "monthly_care": [
+    {
+     "month": "Jan",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 77,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Feb",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 101,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Mar",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 128,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Apr",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 151,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "May",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 155,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jun",
+     "season": "hot_dry",
+     "water_demand_vs_year_avg_pct": 122,
+     "water": "Water more. Check pots daily; small pots may need water twice a day. Raise drip minutes in small steps.",
+     "feed": "Feed lightly and in the cool of the evening. Skip feeding on extreme-heat days.",
+     "watch": "Mites, thrips, leaf scorch. Mulch pots and give afternoon shade."
+    },
+    {
+     "month": "Jul",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 74,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Aug",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 68,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Sep",
+     "season": "wet",
+     "water_demand_vs_year_avg_pct": 75,
+     "water": "Water less. Skip watering after rain on open floors and lower drip minutes. Keep drain holes clear.",
+     "feed": "Smaller, more frequent feeds, since rain washes nutrients out of pots. Do not feed just before heavy rain.",
+     "watch": "Fungal disease, root rot, snails. Remove infected leaves and improve airflow."
+    },
+    {
+     "month": "Oct",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 89,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Nov",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 85,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    },
+    {
+     "month": "Dec",
+     "season": "mild",
+     "water_demand_vs_year_avg_pct": 75,
+     "water": "Normal watering. Follow the daily forecast.",
+     "feed": "Main growing season: follow the regular feeding schedule.",
+     "watch": "Routine pest checks."
+    }
+   ],
+   "year_2026": {
+    "through": "2026-11-28",
+    "tmax": [
+     27.5,
+     32.2,
+     36.2,
+     38.8,
+     42,
+     39.6,
+     33.4,
+     32.5,
+     33.5,
+     36.5,
+     33.5
+    ],
+    "tmin": [
+     15.8,
+     20.6,
+     24.3,
+     26.5,
+     29,
+     28.9,
+     26.5,
+     26.1,
+     26,
+     25.8,
+     21.7
+    ],
+    "rain": [
+     1,
+     1,
+     4,
+     7,
+     2,
+     37,
+     410,
+     122,
+     162,
+     2,
+     0
+    ]
+   },
+   "y2026_vs_normal": {
+    "by_month": [
+     {
+      "month": "Jan",
+      "tmax_diff_c": 0.1,
+      "tmin_diff_c": 1.8,
+      "rain_mm": 1,
+      "normal_rain_mm": 1,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Feb",
+      "tmax_diff_c": 1.0,
+      "tmin_diff_c": 3.8,
+      "rain_mm": 1,
+      "normal_rain_mm": 0,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Mar",
+      "tmax_diff_c": 0.6,
+      "tmin_diff_c": 3.1,
+      "rain_mm": 4,
+      "normal_rain_mm": 2,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Apr",
+      "tmax_diff_c": -1.0,
+      "tmin_diff_c": 1.2,
+      "rain_mm": 7,
+      "normal_rain_mm": 2,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "May",
+      "tmax_diff_c": 1,
+      "tmin_diff_c": 1.3,
+      "rain_mm": 2,
+      "normal_rain_mm": 14,
+      "rain_diff_pct": null
+     },
+     {
+      "month": "Jun",
+      "tmax_diff_c": 1.6,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 37,
+      "normal_rain_mm": 89,
+      "rain_diff_pct": -58
+     },
+     {
+      "month": "Jul",
+      "tmax_diff_c": 1.2,
+      "tmin_diff_c": 0.4,
+      "rain_mm": 410,
+      "normal_rain_mm": 423,
+      "rain_diff_pct": -3
+     },
+     {
+      "month": "Aug",
+      "tmax_diff_c": 1.4,
+      "tmin_diff_c": 0.8,
+      "rain_mm": 122,
+      "normal_rain_mm": 307,
+      "rain_diff_pct": -60
+     },
+     {
+      "month": "Sep",
+      "tmax_diff_c": 1.8,
+      "tmin_diff_c": 1.1,
+      "rain_mm": 162,
+      "normal_rain_mm": 177,
+      "rain_diff_pct": -8
+     },
+     {
+      "month": "Oct",
+      "tmax_diff_c": 3.0,
+      "tmin_diff_c": 2.9,
+      "rain_mm": 2,
+      "normal_rain_mm": 41,
+      "rain_diff_pct": -95
+     },
+     {
+      "month": "Nov",
+      "tmax_diff_c": 1.8,
+      "tmin_diff_c": 2.6,
+      "rain_mm": 0,
+      "normal_rain_mm": 7,
+      "rain_diff_pct": null
+     }
+    ],
+    "jan_to_nov28": {
+     "tmax_diff_c": 1.1,
+     "tmin_diff_c": 1.8,
+     "rain_total_mm": 748,
+     "normal_rain_total_mm": 1063,
+     "rain_diff_pct": -30
+    }
+   },
+   "sow_or_plant_months": {
+    "tomato": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "cherry_tomato": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "chilli": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "capsicum": [
+     "Jan",
+     "Dec"
+    ],
+    "brinjal": [
+     "Feb",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "okra": [
+     "Mar",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "cucumber": [
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bottle_gourd": [
+     "Mar",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "bitter_gourd": [
+     "Mar",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "ridge_gourd": [
+     "Mar",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "french_beans": [
+     "Jan",
+     "Dec"
+    ],
+    "peas": [],
+    "spinach": [
+     "Jan",
+     "Dec"
+    ],
+    "fenugreek": [
+     "Jan",
+     "Dec"
+    ],
+    "coriander": [
+     "Jan",
+     "Dec"
+    ],
+    "amaranth": [
+     "Mar",
+     "Jun",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lettuce": [
+     "Jan"
+    ],
+    "mint": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "tulsi": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_basil": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "curry_leaf": [
+     "Feb",
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "lemongrass": [
+     "Feb",
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "spring_onion": [
+     "Jan",
+     "Dec"
+    ],
+    "carrot": [
+     "Jan"
+    ],
+    "radish": [
+     "Jan",
+     "Dec"
+    ],
+    "ginger": [
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "turmeric": [
+     "Mar",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "lemon": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "orange": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "sweet_lime": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "mango_dwarf": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "guava": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "papaya": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pomegranate": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "fig": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "chikoo": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "avocado": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "banana": [
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "grapes": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "passion_fruit": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "dragon_fruit": [
+     "Feb",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "strawberry": [
+     "Jan"
+    ],
+    "rose": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "hibiscus": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "jasmine": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "marigold": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Nov",
+     "Dec"
+    ],
+    "chrysanthemum": [
+     "Jan",
+     "Dec"
+    ],
+    "money_plant": [
+     "Jan",
+     "Feb",
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "snake_plant": [
+     "Jan",
+     "Feb",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "aloe_vera": [
+     "Jan",
+     "Feb",
+     "Oct",
+     "Nov",
+     "Dec"
+    ],
+    "pineapple": [
+     "Feb",
+     "Sep",
+     "Oct",
+     "Nov",
+     "Dec"
+    ]
+   },
+   "possible_with_care_months": {
+    "tomato": [
+     "Oct"
+    ],
+    "cherry_tomato": [
+     "Oct"
+    ],
+    "chilli": [
+     "Oct"
+    ],
+    "capsicum": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "brinjal": [
+     "Jan",
+     "Mar",
+     "Aug"
+    ],
+    "okra": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Dec"
+    ],
+    "cucumber": [
+     "Feb",
+     "Mar",
+     "Aug",
+     "Dec"
+    ],
+    "bottle_gourd": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Dec"
+    ],
+    "bitter_gourd": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Dec"
+    ],
+    "ridge_gourd": [
+     "Feb",
+     "Jun",
+     "Aug",
+     "Dec"
+    ],
+    "french_beans": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "peas": [
+     "Jan",
+     "Dec"
+    ],
+    "spinach": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "fenugreek": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "coriander": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "amaranth": [
+     "Feb",
+     "Apr",
+     "Aug",
+     "Dec"
+    ],
+    "lettuce": [
+     "Dec"
+    ],
+    "mint": [
+     "Aug",
+     "Oct"
+    ],
+    "tulsi": [
+     "Jun",
+     "Jul"
+    ],
+    "sweet_basil": [
+     "Mar",
+     "Aug"
+    ],
+    "curry_leaf": [
+     "Jan",
+     "Jun",
+     "Jul"
+    ],
+    "lemongrass": [
+     "Jan",
+     "Jun",
+     "Jul"
+    ],
+    "spring_onion": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "carrot": [
+     "Dec"
+    ],
+    "radish": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "ginger": [
+     "Feb",
+     "Jun",
+     "Jul",
+     "Dec"
+    ],
+    "turmeric": [
+     "Feb",
+     "Jun",
+     "Jul",
+     "Dec"
+    ],
+    "lemon": [
+     "Mar",
+     "Jul"
+    ],
+    "orange": [
+     "Mar",
+     "Jul"
+    ],
+    "sweet_lime": [
+     "Mar",
+     "Jul"
+    ],
+    "mango_dwarf": [
+     "Mar",
+     "Jul"
+    ],
+    "guava": [
+     "Mar",
+     "Jul"
+    ],
+    "papaya": [
+     "Mar",
+     "Jul"
+    ],
+    "pomegranate": [
+     "Mar",
+     "Jul"
+    ],
+    "fig": [
+     "Mar",
+     "Jul"
+    ],
+    "chikoo": [
+     "Mar",
+     "Jul"
+    ],
+    "avocado": [
+     "Mar",
+     "Jul"
+    ],
+    "banana": [
+     "Jan",
+     "Mar",
+     "Jul"
+    ],
+    "grapes": [
+     "Mar",
+     "Jul"
+    ],
+    "passion_fruit": [
+     "Mar",
+     "Jul"
+    ],
+    "dragon_fruit": [
+     "Jan",
+     "Mar",
+     "Aug"
+    ],
+    "strawberry": [
+     "Dec"
+    ],
+    "rose": [
+     "Oct"
+    ],
+    "hibiscus": [
+     "Mar",
+     "Jul"
+    ],
+    "jasmine": [
+     "Mar",
+     "Jul"
+    ],
+    "marigold": [
+     "Aug",
+     "Oct"
+    ],
+    "chrysanthemum": [
+     "Feb",
+     "Sep",
+     "Nov"
+    ],
+    "money_plant": [
+     "Mar",
+     "Jul"
+    ],
+    "snake_plant": [
+     "Mar"
+    ],
+    "aloe_vera": [
+     "Mar",
+     "Sep"
+    ],
+    "pineapple": [
+     "Jan",
+     "Mar",
+     "Aug"
+    ]
+   }
+  }
+ }
+}
